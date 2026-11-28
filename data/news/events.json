@@ -106,7 +106,8 @@
   "federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm": "eaef2d5244bfd",
   "destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_412_132.html": "e95dea0ace944",
   "bundesbank.de/de/presse/pressemitteilungen/ezb/ergebnisse-der-ezb-umfrage-zu-den-verbrauchererwartungen-oktober-2026-1017178": "e3a0603a05d99",
-  "ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html": "e5a80c08964b2"
+  "ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html": "e5a80c08964b2",
+  "ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html": "e338eb99115c3"
  },
  "events": {
   "ebd4c87ff6729": {
@@ -9854,7 +9855,7 @@
    "revision": 1,
    "evidence_hash": "077cc8a1278b1af9",
    "first_seen_at": "2026-11-26T17:01:21.154Z",
-   "last_seen_at": "2026-11-26T17:01:21.154Z",
+   "last_seen_at": "2026-11-28T15:38:58.098Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html",
    "article": {
     "id": "n-31bec9a16472",
@@ -9872,8 +9873,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html",
     "also": [],
     "published_at": "2026-11-26T07:00:00.000Z",
-    "retrieved_at": "2026-11-26T17:01:21.154Z",
-    "created_at": "2026-11-26T17:01:21.154Z",
+    "retrieved_at": "2026-11-28T15:38:58.098Z",
+    "created_at": "2026-11-28T15:38:58.098Z",
     "evidence": {
      "kind": "page",
      "chars": 8152,
@@ -9883,7 +9884,7 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 3.5,
+     "score": 3,
      "why": {
       "source": 1,
       "categories": [
@@ -9892,7 +9893,7 @@
        "industrie"
       ],
       "core": false,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
@@ -9933,7 +9934,7 @@
    "revision": 1,
    "evidence_hash": "c6d3495ddfc8b540",
    "first_seen_at": "2026-11-26T17:01:21.154Z",
-   "last_seen_at": "2026-11-27T16:46:45.121Z",
+   "last_seen_at": "2026-11-28T15:38:58.098Z",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
    "article": {
     "id": "n-d185a3607fcf",
@@ -9951,8 +9952,8 @@
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
     "also": [],
     "published_at": "2026-11-25T20:00:00.000Z",
-    "retrieved_at": "2026-11-27T16:46:45.121Z",
-    "created_at": "2026-11-27T16:46:45.121Z",
+    "retrieved_at": "2026-11-28T15:38:58.098Z",
+    "created_at": "2026-11-28T15:38:58.098Z",
     "evidence": {
      "kind": "page",
      "chars": 1555,
@@ -10085,7 +10086,7 @@
    "revision": 1,
    "evidence_hash": "5b8a57f1e2dbf2fb",
    "first_seen_at": "2026-11-27T16:46:45.121Z",
-   "last_seen_at": "2026-11-27T16:46:45.121Z",
+   "last_seen_at": "2026-11-28T15:38:58.098Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_412_132.html",
    "article": {
     "id": "n-95dea0ace944",
@@ -10103,8 +10104,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_412_132.html",
     "also": [],
     "published_at": "2026-11-27T07:00:00.000Z",
-    "retrieved_at": "2026-11-27T16:46:45.121Z",
-    "created_at": "2026-11-27T16:46:45.121Z",
+    "retrieved_at": "2026-11-28T15:38:58.098Z",
+    "created_at": "2026-11-28T15:38:58.098Z",
     "evidence": {
      "kind": "page",
      "chars": 6314,
@@ -10114,7 +10115,7 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 4.5,
+     "score": 4,
      "why": {
       "source": 1,
       "categories": [
@@ -10122,7 +10123,7 @@
        "zinsen"
       ],
       "core": true,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
@@ -10234,7 +10235,7 @@
    "revision": 1,
    "evidence_hash": "ad41ef1b58b52347",
    "first_seen_at": "2026-11-27T16:46:45.121Z",
-   "last_seen_at": "2026-11-27T16:46:45.121Z",
+   "last_seen_at": "2026-11-28T15:38:58.098Z",
    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
    "article": {
     "id": "n-5a80c08964b2",
@@ -10252,8 +10253,8 @@
     "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
     "also": [],
     "published_at": "2026-11-27T14:00:00.000Z",
-    "retrieved_at": "2026-11-27T16:46:45.121Z",
-    "created_at": "2026-11-27T16:46:45.121Z",
+    "retrieved_at": "2026-11-28T15:38:58.098Z",
+    "created_at": "2026-11-28T15:38:58.098Z",
     "evidence": {
      "kind": "page",
      "chars": 7884,
@@ -10263,14 +10264,14 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 2.5,
+     "score": 2,
      "why": {
       "source": 1,
       "categories": [
        "zinsen"
       ],
       "core": false,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
@@ -10288,6 +10289,81 @@
     "naechstes": null,
     "categories": [
      "zinsen"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-11-27",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "e338eb99115c3": {
+   "revision": 1,
+   "evidence_hash": "3a887081d3b9a56a",
+   "first_seen_at": "2026-11-28T15:38:58.098Z",
+   "last_seen_at": "2026-11-28T15:38:58.098Z",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+   "article": {
+    "id": "n-338eb99115c3",
+    "event_id": "e338eb99115c3",
+    "revision": 1,
+    "source": {
+     "id": "ecb",
+     "name": "Europäische Zentralbank",
+     "short": "EZB",
+     "region": "Euroraum",
+     "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+     "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+    },
+    "original_title": "ECB Consumer Expectations Survey results – October 2026",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+    "also": [],
+    "published_at": "2026-11-27T09:00:00.000Z",
+    "retrieved_at": "2026-11-28T15:38:58.098Z",
+    "created_at": "2026-11-28T15:38:58.098Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 6860,
+     "truncated": false,
+     "hash": "3a887081d3b9a56a"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 2,
+     "why": {
+      "source": 1,
+      "categories": [
+       "lebensmittel"
+      ],
+      "core": false,
+      "fresh": false,
+      "sensational": false
+     }
+    },
+    "title": "ECB Consumer Expectations Survey results – October 2026",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "expectations for growth in the price of homes over the next 12 months decreased, while expectations for mortgage interest rates in 12 months’ time remained unchanged."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "lebensmittel"
     ],
     "regions": [],
     "sectors": [],

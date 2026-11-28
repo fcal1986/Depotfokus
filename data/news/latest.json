@@ -1,6 +1,6 @@
 {
- "date": "2026-11-27",
- "generated_at": "2026-11-27T16:46:45.121Z",
+ "date": "2026-11-28",
+ "generated_at": "2026-11-28T15:38:58.098Z",
  "result": "items",
  "note": null,
  "items": [
@@ -20,8 +20,8 @@
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_412_132.html",
    "also": [],
    "published_at": "2026-11-27T07:00:00.000Z",
-   "retrieved_at": "2026-11-27T16:46:45.121Z",
-   "created_at": "2026-11-27T16:46:45.121Z",
+   "retrieved_at": "2026-11-28T15:38:58.098Z",
+   "created_at": "2026-11-28T15:38:58.098Z",
    "evidence": {
     "kind": "page",
     "chars": 6314,
@@ -31,7 +31,7 @@
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 4.5,
+    "score": 4,
     "why": {
      "source": 1,
      "categories": [
@@ -39,7 +39,7 @@
       "zinsen"
      ],
      "core": true,
-     "fresh": true,
+     "fresh": false,
      "sensational": false
     }
    },
@@ -74,8 +74,8 @@
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-379ab3a053f1",
-   "event_id": "e379ab3a053f1",
+   "id": "n-31bec9a16472",
+   "event_id": "e31bec9a16472",
    "revision": 1,
    "source": {
     "id": "destatis",
@@ -85,39 +85,40 @@
     "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
     "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
    },
-   "original_title": "Bruttoinlandsprodukt: Ausführliche Ergebnisse zur Wirtschaftsleistung im 3. Quartal 2026",
-   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_409_811.html",
+   "original_title": "Zahlen zum Advent: Heimische Produktion von Schokolade geht zurück",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html",
    "also": [],
-   "published_at": "2026-11-25T07:00:00.000Z",
-   "retrieved_at": "2026-11-27T16:46:45.121Z",
-   "created_at": "2026-11-27T16:46:45.121Z",
+   "published_at": "2026-11-26T07:00:00.000Z",
+   "retrieved_at": "2026-11-28T15:38:58.098Z",
+   "created_at": "2026-11-28T15:38:58.098Z",
    "evidence": {
     "kind": "page",
-    "chars": 14000,
-    "truncated": true,
-    "hash": "54e591fe0ecffb90"
+    "chars": 8152,
+    "truncated": false,
+    "hash": "077cc8a1278b1af9"
    },
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 4,
+    "score": 3,
     "why": {
      "source": 1,
      "categories": [
-      "lebensmittel",
+      "energie",
+      "preise",
       "industrie"
      ],
-     "core": true,
+     "core": false,
      "fresh": false,
      "sensational": false
     }
    },
-   "title": "Bruttoinlandsprodukt: Ausführliche Ergebnisse zur Wirtschaftsleistung im 3. Quartal 2026",
+   "title": "Zahlen zum Advent: Heimische Produktion von Schokolade geht zurück",
    "kurzfassung": null,
    "facts": [
     {
      "text": null,
-     "quote": "Quartal 2026 – preis-, saison- und kalenderbereinigt – leicht um 0,1 % gestiegen."
+     "quote": "WIESBADEN – Der erste Advent steht vor der Tür, da lohnt sich ein Blick auf ausgewählte Zahlen und Daten zur Advents- und Weihnachtszeit ."
     }
    ],
    "numbers": [],
@@ -125,7 +126,8 @@
    "finanzwirkung": null,
    "naechstes": null,
    "categories": [
-    "lebensmittel",
+    "energie",
+    "preise",
     "industrie"
    ],
    "regions": [],
@@ -136,78 +138,7 @@
    },
    "glossary": [],
    "scenario_link": null,
-   "event_date": "2026-11-25",
-   "words": 0,
-   "length_ok": false,
-   "status": "kurzmeldung",
-   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
-  },
-  {
-   "id": "n-690e608fd5fc",
-   "event_id": "e690e608fd5fc",
-   "revision": 1,
-   "source": {
-    "id": "bea",
-    "name": "U.S. Bureau of Economic Analysis",
-    "short": "BEA",
-    "region": "USA",
-    "license": "US-Bundesbehörde, gemeinfrei",
-    "license_url": "https://www.bea.gov/help/guidelines-for-citing-bea"
-   },
-   "original_title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-   "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-   "also": [],
-   "published_at": "2026-11-25T13:30:00.000Z",
-   "retrieved_at": "2026-11-27T16:46:45.121Z",
-   "created_at": "2026-11-27T16:46:45.121Z",
-   "evidence": {
-    "kind": "page",
-    "chars": 6670,
-    "truncated": false,
-    "hash": "d9d820f4b5f48060"
-   },
-   "pipeline_version": "1.0.0",
-   "model": null,
-   "selection": {
-    "score": 3.9,
-    "why": {
-     "source": 0.9,
-     "categories": [
-      "lebensmittel",
-      "industrie",
-      "unternehmen"
-     ],
-     "core": true,
-     "fresh": false,
-     "sensational": false
-    }
-   },
-   "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-   "kurzfassung": null,
-   "facts": [
-    {
-     "text": null,
-     "quote": "Real gross domestic product (GDP ) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S."
-    }
-   ],
-   "numbers": [],
-   "alltag": null,
-   "finanzwirkung": null,
-   "naechstes": null,
-   "categories": [
-    "lebensmittel",
-    "industrie",
-    "unternehmen"
-   ],
-   "regions": [],
-   "sectors": [],
-   "companies": [],
-   "dividend": {
-    "status": "nicht erwähnt"
-   },
-   "glossary": [],
-   "scenario_link": null,
-   "event_date": "2026-11-25",
+   "event_date": "2026-11-26",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",
@@ -229,8 +160,8 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
    "also": [],
    "published_at": "2026-11-25T20:00:00.000Z",
-   "retrieved_at": "2026-11-27T16:46:45.121Z",
-   "created_at": "2026-11-27T16:46:45.121Z",
+   "retrieved_at": "2026-11-28T15:38:58.098Z",
+   "created_at": "2026-11-28T15:38:58.098Z",
    "evidence": {
     "kind": "page",
     "chars": 1555,
@@ -298,8 +229,8 @@
    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
    "also": [],
    "published_at": "2026-11-27T14:00:00.000Z",
-   "retrieved_at": "2026-11-27T16:46:45.121Z",
-   "created_at": "2026-11-27T16:46:45.121Z",
+   "retrieved_at": "2026-11-28T15:38:58.098Z",
+   "created_at": "2026-11-28T15:38:58.098Z",
    "evidence": {
     "kind": "page",
     "chars": 7884,
@@ -309,14 +240,14 @@
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 2.5,
+    "score": 2,
     "why": {
      "source": 1,
      "categories": [
       "zinsen"
      ],
      "core": false,
-     "fresh": true,
+     "fresh": false,
      "sensational": false
     }
    },
@@ -334,6 +265,73 @@
    "naechstes": null,
    "categories": [
     "zinsen"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-11-27",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-338eb99115c3",
+   "event_id": "e338eb99115c3",
+   "revision": 1,
+   "source": {
+    "id": "ecb",
+    "name": "Europäische Zentralbank",
+    "short": "EZB",
+    "region": "Euroraum",
+    "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+    "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+   },
+   "original_title": "ECB Consumer Expectations Survey results – October 2026",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+   "also": [],
+   "published_at": "2026-11-27T09:00:00.000Z",
+   "retrieved_at": "2026-11-28T15:38:58.098Z",
+   "created_at": "2026-11-28T15:38:58.098Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 6860,
+    "truncated": false,
+    "hash": "3a887081d3b9a56a"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2,
+    "why": {
+     "source": 1,
+     "categories": [
+      "lebensmittel"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "ECB Consumer Expectations Survey results – October 2026",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "expectations for growth in the price of homes over the next 12 months decreased, while expectations for mortgage interest rates in 12 months’ time remained unchanged."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "lebensmittel"
    ],
    "regions": [],
    "sectors": [],
