@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T15:38:58.098Z",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T15:40:04.109Z",
  "result": "items",
  "note": null,
  "items": [
@@ -20,8 +20,8 @@
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_412_132.html",
    "also": [],
    "published_at": "2026-11-27T07:00:00.000Z",
-   "retrieved_at": "2026-11-28T15:38:58.098Z",
-   "created_at": "2026-11-28T15:38:58.098Z",
+   "retrieved_at": "2026-11-29T15:40:04.109Z",
+   "created_at": "2026-11-29T15:40:04.109Z",
    "evidence": {
     "kind": "page",
     "chars": 6314,
@@ -74,146 +74,6 @@
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-31bec9a16472",
-   "event_id": "e31bec9a16472",
-   "revision": 1,
-   "source": {
-    "id": "destatis",
-    "name": "Statistisches Bundesamt",
-    "short": "Destatis",
-    "region": "Deutschland",
-    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
-    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
-   },
-   "original_title": "Zahlen zum Advent: Heimische Produktion von Schokolade geht zurück",
-   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html",
-   "also": [],
-   "published_at": "2026-11-26T07:00:00.000Z",
-   "retrieved_at": "2026-11-28T15:38:58.098Z",
-   "created_at": "2026-11-28T15:38:58.098Z",
-   "evidence": {
-    "kind": "page",
-    "chars": 8152,
-    "truncated": false,
-    "hash": "077cc8a1278b1af9"
-   },
-   "pipeline_version": "1.0.0",
-   "model": null,
-   "selection": {
-    "score": 3,
-    "why": {
-     "source": 1,
-     "categories": [
-      "energie",
-      "preise",
-      "industrie"
-     ],
-     "core": false,
-     "fresh": false,
-     "sensational": false
-    }
-   },
-   "title": "Zahlen zum Advent: Heimische Produktion von Schokolade geht zurück",
-   "kurzfassung": null,
-   "facts": [
-    {
-     "text": null,
-     "quote": "WIESBADEN – Der erste Advent steht vor der Tür, da lohnt sich ein Blick auf ausgewählte Zahlen und Daten zur Advents- und Weihnachtszeit ."
-    }
-   ],
-   "numbers": [],
-   "alltag": null,
-   "finanzwirkung": null,
-   "naechstes": null,
-   "categories": [
-    "energie",
-    "preise",
-    "industrie"
-   ],
-   "regions": [],
-   "sectors": [],
-   "companies": [],
-   "dividend": {
-    "status": "nicht erwähnt"
-   },
-   "glossary": [],
-   "scenario_link": null,
-   "event_date": "2026-11-26",
-   "words": 0,
-   "length_ok": false,
-   "status": "kurzmeldung",
-   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
-  },
-  {
-   "id": "n-d185a3607fcf",
-   "event_id": "ed185a3607fcf",
-   "revision": 1,
-   "source": {
-    "id": "fed",
-    "name": "Federal Reserve",
-    "short": "Fed",
-    "region": "USA",
-    "license": "US-Bundesbehörde, gemeinfrei",
-    "license_url": "https://www.federalreserve.gov/disclaimer.htm"
-   },
-   "original_title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "also": [],
-   "published_at": "2026-11-25T20:00:00.000Z",
-   "retrieved_at": "2026-11-28T15:38:58.098Z",
-   "created_at": "2026-11-28T15:38:58.098Z",
-   "evidence": {
-    "kind": "page",
-    "chars": 1555,
-    "truncated": false,
-    "hash": "c6d3495ddfc8b540"
-   },
-   "pipeline_version": "1.0.0",
-   "model": null,
-   "selection": {
-    "score": 3,
-    "why": {
-     "source": 1,
-     "categories": [
-      "lebensmittel",
-      "zinsen"
-     ],
-     "core": false,
-     "fresh": false,
-     "sensational": false
-    }
-   },
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "kurzfassung": null,
-   "facts": [
-    {
-     "text": null,
-     "quote": "The Federal Reserve Board and the Consumer Financial Protection Bureau today announced the dollar thresholds used to determine whether certain consumer credit and lease transactions in 2027 are subject to certain protections under Regulation Z (Truth in Lending) and Regulation M (Consumer Leasing)."
-    }
-   ],
-   "numbers": [],
-   "alltag": null,
-   "finanzwirkung": null,
-   "naechstes": null,
-   "categories": [
-    "lebensmittel",
-    "zinsen"
-   ],
-   "regions": [],
-   "sectors": [],
-   "companies": [],
-   "dividend": {
-    "status": "nicht erwähnt"
-   },
-   "glossary": [],
-   "scenario_link": null,
-   "event_date": "2026-11-25",
-   "words": 0,
-   "length_ok": false,
-   "status": "kurzmeldung",
-   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
-  },
-  {
    "id": "n-5a80c08964b2",
    "event_id": "e5a80c08964b2",
    "revision": 1,
@@ -229,8 +89,8 @@
    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
    "also": [],
    "published_at": "2026-11-27T14:00:00.000Z",
-   "retrieved_at": "2026-11-28T15:38:58.098Z",
-   "created_at": "2026-11-28T15:38:58.098Z",
+   "retrieved_at": "2026-11-29T15:40:04.109Z",
+   "created_at": "2026-11-29T15:40:04.109Z",
    "evidence": {
     "kind": "page",
     "chars": 7884,
@@ -296,8 +156,8 @@
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
    "also": [],
    "published_at": "2026-11-27T09:00:00.000Z",
-   "retrieved_at": "2026-11-28T15:38:58.098Z",
-   "created_at": "2026-11-28T15:38:58.098Z",
+   "retrieved_at": "2026-11-29T15:40:04.109Z",
+   "created_at": "2026-11-29T15:40:04.109Z",
    "evidence": {
     "kind": "page",
     "chars": 6860,

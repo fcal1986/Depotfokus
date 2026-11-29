@@ -1,0 +1,218 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T15:40:04.109Z",
+ "result": "items",
+ "items": [
+  {
+   "id": "n-95dea0ace944",
+   "event_id": "e95dea0ace944",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Erwerbstätigkeit im Oktober 2026 saisonbereinigt gegenüber dem Vormonat leicht gesunken",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_412_132.html",
+   "also": [],
+   "published_at": "2026-11-27T07:00:00.000Z",
+   "retrieved_at": "2026-11-29T15:40:04.109Z",
+   "created_at": "2026-11-29T15:40:04.109Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 6314,
+    "truncated": false,
+    "hash": "5b8a57f1e2dbf2fb"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 4,
+    "why": {
+     "source": 1,
+     "categories": [
+      "preise",
+      "zinsen"
+     ],
+     "core": true,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Erwerbstätigkeit im Oktober 2026 saisonbereinigt gegenüber dem Vormonat leicht gesunken",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "WIESBADEN – Im Oktober 2026 waren nach Ergebnissen der Erwerbstätigenrechnung rund 45,69 Millionen Personen mit Wohnort in Deutschland (Inländerkonzept) erwerbstätig."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "preise",
+    "zinsen"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-11-27",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-5a80c08964b2",
+   "event_id": "e5a80c08964b2",
+   "revision": 1,
+   "source": {
+    "id": "ecb",
+    "name": "Europäische Zentralbank",
+    "short": "EZB",
+    "region": "Euroraum",
+    "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+    "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+   },
+   "original_title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+   "also": [],
+   "published_at": "2026-11-27T14:00:00.000Z",
+   "retrieved_at": "2026-11-29T15:40:04.109Z",
+   "created_at": "2026-11-29T15:40:04.109Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 7884,
+    "truncated": false,
+    "hash": "ad41ef1b58b52347"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2,
+    "why": {
+     "source": 1,
+     "categories": [
+      "zinsen"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "On 25 November 2026 the ECB announced that it had concluded an agreement with Sveriges Riksbank for Sweden to join T2, the Eurosystem’s real-time gross settlement system."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "zinsen"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-11-27",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-338eb99115c3",
+   "event_id": "e338eb99115c3",
+   "revision": 1,
+   "source": {
+    "id": "ecb",
+    "name": "Europäische Zentralbank",
+    "short": "EZB",
+    "region": "Euroraum",
+    "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+    "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+   },
+   "original_title": "ECB Consumer Expectations Survey results – October 2026",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+   "also": [],
+   "published_at": "2026-11-27T09:00:00.000Z",
+   "retrieved_at": "2026-11-29T15:40:04.109Z",
+   "created_at": "2026-11-29T15:40:04.109Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 6860,
+    "truncated": false,
+    "hash": "3a887081d3b9a56a"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2,
+    "why": {
+     "source": 1,
+     "categories": [
+      "lebensmittel"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "ECB Consumer Expectations Survey results – October 2026",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "expectations for growth in the price of homes over the next 12 months decreased, while expectations for mortgage interest rates in 12 months’ time remained unchanged."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "lebensmittel"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-11-27",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  }
+ ],
+ "held": [
+  {
+   "event_id": "e3a0603a05d99",
+   "title": "Ergebnisse der EZB-Umfrage zu den Verbrauchererwartungen: Oktober 2026",
+   "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ergebnisse-der-ezb-umfrage-zu-den-verbrauchererwartungen-oktober-2026-1017178",
+   "why": "Quellseite nicht lesbar; ein Feed-Titel allein trägt keine Meldung."
+  }
+ ]
+}

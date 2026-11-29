@@ -10086,7 +10086,7 @@
    "revision": 1,
    "evidence_hash": "5b8a57f1e2dbf2fb",
    "first_seen_at": "2026-11-27T16:46:45.121Z",
-   "last_seen_at": "2026-11-28T15:38:58.098Z",
+   "last_seen_at": "2026-11-29T15:40:04.109Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_412_132.html",
    "article": {
     "id": "n-95dea0ace944",
@@ -10104,8 +10104,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_412_132.html",
     "also": [],
     "published_at": "2026-11-27T07:00:00.000Z",
-    "retrieved_at": "2026-11-28T15:38:58.098Z",
-    "created_at": "2026-11-28T15:38:58.098Z",
+    "retrieved_at": "2026-11-29T15:40:04.109Z",
+    "created_at": "2026-11-29T15:40:04.109Z",
     "evidence": {
      "kind": "page",
      "chars": 6314,
@@ -10235,7 +10235,7 @@
    "revision": 1,
    "evidence_hash": "ad41ef1b58b52347",
    "first_seen_at": "2026-11-27T16:46:45.121Z",
-   "last_seen_at": "2026-11-28T15:38:58.098Z",
+   "last_seen_at": "2026-11-29T15:40:04.109Z",
    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
    "article": {
     "id": "n-5a80c08964b2",
@@ -10253,8 +10253,8 @@
     "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
     "also": [],
     "published_at": "2026-11-27T14:00:00.000Z",
-    "retrieved_at": "2026-11-28T15:38:58.098Z",
-    "created_at": "2026-11-28T15:38:58.098Z",
+    "retrieved_at": "2026-11-29T15:40:04.109Z",
+    "created_at": "2026-11-29T15:40:04.109Z",
     "evidence": {
      "kind": "page",
      "chars": 7884,
@@ -10310,7 +10310,7 @@
    "revision": 1,
    "evidence_hash": "3a887081d3b9a56a",
    "first_seen_at": "2026-11-28T15:38:58.098Z",
-   "last_seen_at": "2026-11-28T15:38:58.098Z",
+   "last_seen_at": "2026-11-29T15:40:04.109Z",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
    "article": {
     "id": "n-338eb99115c3",
@@ -10328,8 +10328,8 @@
     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
     "also": [],
     "published_at": "2026-11-27T09:00:00.000Z",
-    "retrieved_at": "2026-11-28T15:38:58.098Z",
-    "created_at": "2026-11-28T15:38:58.098Z",
+    "retrieved_at": "2026-11-29T15:40:04.109Z",
+    "created_at": "2026-11-29T15:40:04.109Z",
     "evidence": {
      "kind": "page",
      "chars": 6860,
