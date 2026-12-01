@@ -10388,7 +10388,7 @@
    "revision": 1,
    "evidence_hash": "8e8abacad6942dd1",
    "first_seen_at": "2026-11-30T19:26:21.007Z",
-   "last_seen_at": "2026-11-30T19:26:21.007Z",
+   "last_seen_at": "2026-12-01T07:10:05.570Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
    "article": {
     "id": "n-51a3833c785b",
@@ -10406,8 +10406,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
     "also": [],
     "published_at": "2026-11-30T13:00:00.000Z",
-    "retrieved_at": "2026-11-30T19:26:21.007Z",
-    "created_at": "2026-11-30T19:26:21.007Z",
+    "retrieved_at": "2026-12-01T07:10:05.570Z",
+    "created_at": "2026-12-01T07:10:05.570Z",
     "evidence": {
      "kind": "page",
      "chars": 3494,
@@ -10467,7 +10467,7 @@
    "revision": 1,
    "evidence_hash": "291cefb8b9f06157",
    "first_seen_at": "2026-11-30T19:26:21.007Z",
-   "last_seen_at": "2026-11-30T19:26:21.007Z",
+   "last_seen_at": "2026-12-01T07:10:05.570Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html",
    "article": {
     "id": "n-b2e7a929319b",
@@ -10485,8 +10485,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html",
     "also": [],
     "published_at": "2026-11-30T07:00:00.000Z",
-    "retrieved_at": "2026-11-30T19:26:21.007Z",
-    "created_at": "2026-11-30T19:26:21.007Z",
+    "retrieved_at": "2026-12-01T07:10:05.570Z",
+    "created_at": "2026-12-01T07:10:05.570Z",
     "evidence": {
      "kind": "page",
      "chars": 5736,
@@ -10496,7 +10496,7 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 3.5,
+     "score": 3,
      "why": {
       "source": 1,
       "categories": [
@@ -10504,7 +10504,7 @@
        "unternehmen"
       ],
       "core": false,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
@@ -10541,15 +10541,15 @@
    "history": []
   },
   "ef9d5f96ce399": {
-   "revision": 1,
-   "evidence_hash": "cfb9fe548470aa8a",
+   "revision": 2,
+   "evidence_hash": "0c844c1892582b53",
    "first_seen_at": "2026-11-30T19:26:21.007Z",
-   "last_seen_at": "2026-11-30T19:26:21.007Z",
+   "last_seen_at": "2026-12-01T07:10:05.570Z",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
    "article": {
     "id": "n-f9d5f96ce399",
     "event_id": "ef9d5f96ce399",
-    "revision": 1,
+    "revision": 2,
     "source": {
      "id": "eia",
      "name": "U.S. Energy Information Administration",
@@ -10562,13 +10562,13 @@
     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
     "also": [],
     "published_at": "2026-11-30T14:00:00.000Z",
-    "retrieved_at": "2026-11-30T19:26:21.007Z",
+    "retrieved_at": "2026-12-01T07:10:05.570Z",
     "created_at": "2026-11-30T19:26:21.007Z",
     "evidence": {
      "kind": "page",
-     "chars": 7313,
+     "chars": 7607,
      "truncated": false,
-     "hash": "cfb9fe548470aa8a"
+     "hash": "0c844c1892582b53"
     },
     "pipeline_version": "1.0.0",
     "model": null,
@@ -10584,12 +10584,14 @@
       "sensational": false
      }
     },
+    "revised_at": "2026-12-01T07:10:05.570Z",
+    "revision_note": "Die Quelle wurde seit der letzten Fassung geändert; Text und Belege neu geprüft.",
     "title": "California is a large and changing fuel market",
     "kurzfassung": null,
     "facts": [
      {
       "text": null,
-      "quote": "California is the anchor of the transportation fuels market for the West Coast of the United States—also known as Petroleum Administration for Defense District 5 (PADD 5) ."
+      "quote": "Barrels per calendar day capacity represents the operator’s estimate of the input volume a unit can process in a 24-hour period under usual operating conditions."
      }
     ],
     "numbers": [],
@@ -10613,7 +10615,13 @@
     "status": "kurzmeldung",
     "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
    },
-   "history": []
+   "history": [
+    {
+     "revision": 1,
+     "at": "2026-11-30T19:26:21.007Z",
+     "hash": "cfb9fe548470aa8a"
+    }
+   ]
   }
  }
 }

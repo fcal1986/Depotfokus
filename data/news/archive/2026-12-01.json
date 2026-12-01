@@ -1,0 +1,217 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T07:10:05.570Z",
+ "result": "items",
+ "items": [
+  {
+   "id": "n-51a3833c785b",
+   "event_id": "e51a3833c785b",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
+   "also": [],
+   "published_at": "2026-11-30T13:00:00.000Z",
+   "retrieved_at": "2026-12-01T07:10:05.570Z",
+   "created_at": "2026-12-01T07:10:05.570Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 3494,
+    "truncated": false,
+    "hash": "8e8abacad6942dd1"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 4.5,
+    "why": {
+     "source": 1,
+     "categories": [
+      "lebensmittel",
+      "energie",
+      "preise"
+     ],
+     "core": true,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "WIESBADEN – Die Inflationsrate in Deutschland wird im November 2026 voraussichtlich +2,6 % betragen."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "lebensmittel",
+    "energie",
+    "preise"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-11-30",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-b2e7a929319b",
+   "event_id": "eb2e7a929319b",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Einzelhandelsumsatz im Oktober 2026 real um 0,5 % höher als im Vormonat",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html",
+   "also": [],
+   "published_at": "2026-11-30T07:00:00.000Z",
+   "retrieved_at": "2026-12-01T07:10:05.570Z",
+   "created_at": "2026-12-01T07:10:05.570Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 5736,
+    "truncated": false,
+    "hash": "291cefb8b9f06157"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 3,
+    "why": {
+     "source": 1,
+     "categories": [
+      "lebensmittel",
+      "unternehmen"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Einzelhandelsumsatz im Oktober 2026 real um 0,5 % höher als im Vormonat",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "WIESBADEN – Der Umsatz der Einzelhandelsunternehmen in Deutschland ist nach vorläufigen Ergebnissen des Statistischen Bundesamtes (Destatis) im Oktober 2026 gegenüber September 2026 kalender- und saisonbereinigt real (preisbereinigt) um 0,5 % und nominal (nicht preisbereinigt) um 0,2 % gestiegen."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "lebensmittel",
+    "unternehmen"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-11-30",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-f9d5f96ce399",
+   "event_id": "ef9d5f96ce399",
+   "revision": 2,
+   "source": {
+    "id": "eia",
+    "name": "U.S. Energy Information Administration",
+    "short": "EIA",
+    "region": "USA/Welt",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.eia.gov/about/copyrights_reuse.php"
+   },
+   "original_title": "California is a large and changing fuel market",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+   "also": [],
+   "published_at": "2026-11-30T14:00:00.000Z",
+   "retrieved_at": "2026-12-01T07:10:05.570Z",
+   "created_at": "2026-11-30T19:26:21.007Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 7607,
+    "truncated": false,
+    "hash": "0c844c1892582b53"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.3,
+    "why": {
+     "source": 0.8,
+     "categories": [
+      "energie"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "revised_at": "2026-12-01T07:10:05.570Z",
+   "revision_note": "Die Quelle wurde seit der letzten Fassung geändert; Text und Belege neu geprüft.",
+   "title": "California is a large and changing fuel market",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Barrels per calendar day capacity represents the operator’s estimate of the input volume a unit can process in a 24-hour period under usual operating conditions."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "energie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-11-30",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  }
+ ],
+ "held": []
+}
