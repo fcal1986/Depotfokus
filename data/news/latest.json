@@ -1,55 +1,54 @@
 {
- "date": "2026-12-03",
- "generated_at": "2026-12-03T07:42:05.971Z",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T14:58:42.185Z",
  "result": "items",
  "note": null,
  "items": [
   {
-   "id": "n-51a3833c785b",
-   "event_id": "e51a3833c785b",
+   "id": "n-e0dc57c15fc0",
+   "event_id": "ee0dc57c15fc0",
    "revision": 1,
    "source": {
-    "id": "destatis",
-    "name": "Statistisches Bundesamt",
-    "short": "Destatis",
-    "region": "Deutschland",
-    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
-    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+    "id": "fao",
+    "name": "Ernährungs- und Landwirtschaftsorganisation der UN",
+    "short": "FAO",
+    "region": "Welt",
+    "license": "Wiedergabe mit Quellenangabe (FAO Copyright, CC BY-NC-SA 3.0 IGO)",
+    "license_url": "https://www.fao.org/contact-us/terms/en/"
    },
-   "original_title": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
-   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
+   "original_title": "FAO Food Price Index declines in November, led by maize and sugar prices",
+   "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en",
    "also": [],
-   "published_at": "2026-11-30T13:00:00.000Z",
-   "retrieved_at": "2026-12-03T07:42:05.971Z",
-   "created_at": "2026-12-03T07:42:05.971Z",
+   "published_at": "2026-12-04T12:00:00.000Z",
+   "retrieved_at": "2026-12-04T14:58:42.185Z",
+   "created_at": "2026-12-04T14:58:42.185Z",
    "evidence": {
     "kind": "page",
-    "chars": 3494,
+    "chars": 6254,
     "truncated": false,
-    "hash": "8e8abacad6942dd1"
+    "hash": "d927e5167550ee3e"
    },
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 4,
+    "score": 4.3,
     "why": {
-     "source": 1,
+     "source": 0.8,
      "categories": [
       "lebensmittel",
-      "energie",
       "preise"
      ],
      "core": true,
-     "fresh": false,
+     "fresh": true,
      "sensational": false
     }
    },
-   "title": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
+   "title": "FAO Food Price Index declines in November, led by maize and sugar prices",
    "kurzfassung": null,
    "facts": [
     {
      "text": null,
-     "quote": "WIESBADEN – Die Inflationsrate in Deutschland wird im November 2026 voraussichtlich +2,6 % betragen."
+     "quote": "Rome – The benchmark index of world food commodity prices declined in November, led by lower cereal and sugar quotations, according to new data released today by the Food and Agriculture Organization of the United Nations (FAO)."
     }
    ],
    "numbers": [],
@@ -58,7 +57,6 @@
    "naechstes": null,
    "categories": [
     "lebensmittel",
-    "energie",
     "preise"
    ],
    "regions": [],
@@ -69,15 +67,153 @@
    },
    "glossary": [],
    "scenario_link": null,
-   "event_date": "2026-11-30",
+   "event_date": "2026-12-04",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-3bb861c99171",
-   "event_id": "e3bb861c99171",
+   "id": "n-f4bf74086225",
+   "event_id": "ef4bf74086225",
+   "revision": 1,
+   "source": {
+    "id": "eurostat",
+    "name": "Eurostat",
+    "short": "Eurostat",
+    "region": "EU/Euroraum",
+    "license": "Weiterverwendung mit Quellenangabe (Eurostat Copyright Notice)",
+    "license_url": "https://ec.europa.eu/eurostat/about-us/policies/copyright"
+   },
+   "original_title": "Volume of retail trade up by 0.4% in the euro area and by 0.3% in the EU",
+   "url": "https://ec.europa.eu/eurostat/product?code=4-04122026-ap",
+   "also": [],
+   "published_at": "2026-12-04T10:00:00.000Z",
+   "retrieved_at": "2026-12-04T14:58:42.185Z",
+   "created_at": "2026-12-04T14:58:42.185Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 11368,
+    "truncated": false,
+    "hash": "f511e7b8c382debc"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 3.5,
+    "why": {
+     "source": 1,
+     "categories": [
+      "lebensmittel",
+      "industrie"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Volume of retail trade up by 0.4% in the euro area and by 0.3% in the EU",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Printing can have negative environmental impacts due to paper waste."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "lebensmittel",
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-04",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-04f75473d305",
+   "event_id": "e04f75473d305",
+   "revision": 1,
+   "source": {
+    "id": "bundesbank",
+    "name": "Deutsche Bundesbank",
+    "short": "Bundesbank",
+    "region": "Deutschland",
+    "license": "Nachdruck mit Quellenangabe gestattet",
+    "license_url": "https://www.bundesbank.de/de/service/impressum"
+   },
+   "original_title": "Neuer Beauftragter für Corporate Governance der Deutschen Bundesbank",
+   "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/neuer-beauftragter-fuer-corporate-governance-der-deutschen-bundesbank-945108",
+   "also": [],
+   "published_at": "2026-12-03T10:00:00.000Z",
+   "retrieved_at": "2026-12-04T14:58:42.185Z",
+   "created_at": "2026-12-04T14:58:42.185Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 1473,
+    "truncated": false,
+    "hash": "511e2bf415d30f96"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.9,
+    "why": {
+     "source": 0.9,
+     "categories": [
+      "zinsen",
+      "unternehmen"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Neuer Beauftragter für Corporate Governance der Deutschen Bundesbank",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Dezember 2026 zum Beauftragten für Corporate Governance der Bundesbank ernannt."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "zinsen",
+    "unternehmen"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-03",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-80f5ea0e4bc6",
+   "event_id": "e80f5ea0e4bc6",
    "revision": 1,
    "source": {
     "id": "fao",
@@ -87,22 +223,22 @@
     "license": "Wiedergabe mit Quellenangabe (FAO Copyright, CC BY-NC-SA 3.0 IGO)",
     "license_url": "https://www.fao.org/contact-us/terms/en/"
    },
-   "original_title": "More food, longer supply chains and new vulnerabilities have reshaped global agrifood systems",
-   "url": "https://www.fao.org/newsroom/detail/more-food-longer-supply-chains-and-new-vulnerabilities-have-reshaped-global-agrifood-systems/en",
+   "original_title": "FAO urges action on soil compaction to protect food production",
+   "url": "https://www.fao.org/newsroom/detail/fao-urges-action-on-soil-compaction-to-protect-food-production/en",
    "also": [],
-   "published_at": "2026-12-02T12:00:00.000Z",
-   "retrieved_at": "2026-12-03T07:42:05.971Z",
-   "created_at": "2026-12-03T07:42:05.971Z",
+   "published_at": "2026-12-03T12:00:00.000Z",
+   "retrieved_at": "2026-12-04T14:58:42.185Z",
+   "created_at": "2026-12-04T14:58:42.185Z",
    "evidence": {
     "kind": "page",
-    "chars": 6368,
+    "chars": 5221,
     "truncated": false,
-    "hash": "1b7064d66af0bae1"
+    "hash": "8dae13927012b34b"
    },
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 3.3,
+    "score": 2.8,
     "why": {
      "source": 0.8,
      "categories": [
@@ -110,16 +246,16 @@
       "energie"
      ],
      "core": false,
-     "fresh": true,
+     "fresh": false,
      "sensational": false
     }
    },
-   "title": "More food, longer supply chains and new vulnerabilities have reshaped global agrifood systems",
+   "title": "FAO urges action on soil compaction to protect food production",
    "kurzfassung": null,
    "facts": [
     {
      "text": null,
-     "quote": "Today, aggregation, processing, logistics, retail and food service have become the backbone of agrifood systems, shaping how value and jobs are distributed."
+     "quote": "Tashkent – The Food and Agriculture Organization of the United Nations (FAO) today called for action to tackle soil compaction, which can reduce crop yields by up to one-third, at the global celebration of World Soil Day 2026 in Tashkent."
     }
    ],
    "numbers": [],
@@ -138,124 +274,56 @@
    },
    "glossary": [],
    "scenario_link": null,
-   "event_date": "2026-12-02",
+   "event_date": "2026-12-03",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-af25df821611",
-   "event_id": "eaf25df821611",
+   "id": "n-3cd86e16ea4f",
+   "event_id": "e3cd86e16ea4f",
    "revision": 1,
    "source": {
-    "id": "eurostat",
-    "name": "Eurostat",
-    "short": "Eurostat",
-    "region": "EU/Euroraum",
-    "license": "Weiterverwendung mit Quellenangabe (Eurostat Copyright Notice)",
-    "license_url": "https://ec.europa.eu/eurostat/about-us/policies/copyright"
+    "id": "ecb",
+    "name": "Europäische Zentralbank",
+    "short": "EZB",
+    "region": "Euroraum",
+    "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+    "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
    },
-   "original_title": "Euro area annual inflation down to 3.7%",
-   "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap",
+   "original_title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
    "also": [],
-   "published_at": "2026-12-01T10:00:00.000Z",
-   "retrieved_at": "2026-12-03T07:42:05.971Z",
-   "created_at": "2026-12-03T07:42:05.971Z",
+   "published_at": "2026-12-04T08:15:00.000Z",
+   "retrieved_at": "2026-12-04T14:58:42.185Z",
+   "created_at": "2026-12-04T14:58:42.185Z",
    "evidence": {
     "kind": "page",
-    "chars": 4823,
+    "chars": 13333,
     "truncated": false,
-    "hash": "910163c9e822d3d2"
+    "hash": "a7a68769034539d7"
    },
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 3,
+    "score": 2.5,
     "why": {
      "source": 1,
      "categories": [
-      "preise"
-     ],
-     "core": true,
-     "fresh": false,
-     "sensational": false
-    }
-   },
-   "title": "Euro area annual inflation down to 3.7%",
-   "kurzfassung": null,
-   "facts": [
-    {
-     "text": null,
-     "quote": "Printing can have negative environmental impacts due to paper waste."
-    }
-   ],
-   "numbers": [],
-   "alltag": null,
-   "finanzwirkung": null,
-   "naechstes": null,
-   "categories": [
-    "preise"
-   ],
-   "regions": [],
-   "sectors": [],
-   "companies": [],
-   "dividend": {
-    "status": "nicht erwähnt"
-   },
-   "glossary": [],
-   "scenario_link": null,
-   "event_date": "2026-12-01",
-   "words": 0,
-   "length_ok": false,
-   "status": "kurzmeldung",
-   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
-  },
-  {
-   "id": "n-b815e35dfebd",
-   "event_id": "eb815e35dfebd",
-   "revision": 1,
-   "source": {
-    "id": "eia",
-    "name": "U.S. Energy Information Administration",
-    "short": "EIA",
-    "region": "USA/Welt",
-    "license": "US-Bundesbehörde, gemeinfrei",
-    "license_url": "https://www.eia.gov/about/copyrights_reuse.php"
-   },
-   "original_title": "Hawaii imports fuel to supplement its lone oil refinery",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
-   "also": [],
-   "published_at": "2026-12-01T14:00:00.000Z",
-   "retrieved_at": "2026-12-03T07:42:05.971Z",
-   "created_at": "2026-12-03T07:42:05.971Z",
-   "evidence": {
-    "kind": "page",
-    "chars": 7596,
-    "truncated": false,
-    "hash": "d1041f8d1b99ae44"
-   },
-   "pipeline_version": "1.0.0",
-   "model": null,
-   "selection": {
-    "score": 2.8,
-    "why": {
-     "source": 0.8,
-     "categories": [
-      "energie",
       "industrie"
      ],
      "core": false,
-     "fresh": false,
+     "fresh": true,
      "sensational": false
     }
    },
-   "title": "Hawaii imports fuel to supplement its lone oil refinery",
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
    "kurzfassung": null,
    "facts": [
     {
      "text": null,
-     "quote": "Barrels per calendar day capacity represents the operator’s estimate of the input volume a unit can process in a 24-hour period under usual operating conditions."
+     "quote": "Until recently, the debate surrounding artificial intelligence (AI) centred on whether the technology would deliver measurable benefits."
     }
    ],
    "numbers": [],
@@ -263,7 +331,6 @@
    "finanzwirkung": null,
    "naechstes": null,
    "categories": [
-    "energie",
     "industrie"
    ],
    "regions": [],
@@ -274,74 +341,7 @@
    },
    "glossary": [],
    "scenario_link": null,
-   "event_date": "2026-12-01",
-   "words": 0,
-   "length_ok": false,
-   "status": "kurzmeldung",
-   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
-  },
-  {
-   "id": "n-715f34ea0182",
-   "event_id": "e715f34ea0182",
-   "revision": 1,
-   "source": {
-    "id": "destatis",
-    "name": "Statistisches Bundesamt",
-    "short": "Destatis",
-    "region": "Deutschland",
-    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
-    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
-   },
-   "original_title": "2023: Personalausstattung in Pflegeheimen in Westdeutschland höher als in Ostdeutschland",
-   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_419_23.html",
-   "also": [],
-   "published_at": "2026-12-03T07:00:00.000Z",
-   "retrieved_at": "2026-12-03T07:42:05.971Z",
-   "created_at": "2026-12-03T07:42:05.971Z",
-   "evidence": {
-    "kind": "page",
-    "chars": 7755,
-    "truncated": false,
-    "hash": "fe49d18f575ef7aa"
-   },
-   "pipeline_version": "1.0.0",
-   "model": null,
-   "selection": {
-    "score": 2.5,
-    "why": {
-     "source": 1,
-     "categories": [
-      "preise"
-     ],
-     "core": false,
-     "fresh": true,
-     "sensational": false
-    }
-   },
-   "title": "2023: Personalausstattung in Pflegeheimen in Westdeutschland höher als in Ostdeutschland",
-   "kurzfassung": null,
-   "facts": [
-    {
-     "text": null,
-     "quote": "WIESBADEN – Im Jahr 2023 waren in Deutschland insgesamt 229 250 Pflegevollkräfte in Dauer- oder Kurzzeitpflegeheimen für ältere Menschen beschäftigt."
-    }
-   ],
-   "numbers": [],
-   "alltag": null,
-   "finanzwirkung": null,
-   "naechstes": null,
-   "categories": [
-    "preise"
-   ],
-   "regions": [],
-   "sectors": [],
-   "companies": [],
-   "dividend": {
-    "status": "nicht erwähnt"
-   },
-   "glossary": [],
-   "scenario_link": null,
-   "event_date": "2026-12-03",
+   "event_date": "2026-12-04",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",
