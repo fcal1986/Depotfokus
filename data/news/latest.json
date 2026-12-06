@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-05T15:44:57.006Z",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T15:46:14.560Z",
  "result": "items",
  "note": null,
  "items": [
@@ -20,8 +20,8 @@
    "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en",
    "also": [],
    "published_at": "2026-12-04T12:00:00.000Z",
-   "retrieved_at": "2026-12-05T15:44:57.006Z",
-   "created_at": "2026-12-05T15:44:57.006Z",
+   "retrieved_at": "2026-12-06T15:46:14.560Z",
+   "created_at": "2026-12-06T15:46:14.560Z",
    "evidence": {
     "kind": "page",
     "chars": 6254,
@@ -89,8 +89,8 @@
    "url": "https://ec.europa.eu/eurostat/product?code=4-04122026-ap",
    "also": [],
    "published_at": "2026-12-04T10:00:00.000Z",
-   "retrieved_at": "2026-12-05T15:44:57.006Z",
-   "created_at": "2026-12-05T15:44:57.006Z",
+   "retrieved_at": "2026-12-06T15:46:14.560Z",
+   "created_at": "2026-12-06T15:46:14.560Z",
    "evidence": {
     "kind": "page",
     "chars": 11368,
@@ -143,144 +143,6 @@
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-04f75473d305",
-   "event_id": "e04f75473d305",
-   "revision": 1,
-   "source": {
-    "id": "bundesbank",
-    "name": "Deutsche Bundesbank",
-    "short": "Bundesbank",
-    "region": "Deutschland",
-    "license": "Nachdruck mit Quellenangabe gestattet",
-    "license_url": "https://www.bundesbank.de/de/service/impressum"
-   },
-   "original_title": "Neuer Beauftragter für Corporate Governance der Deutschen Bundesbank",
-   "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/neuer-beauftragter-fuer-corporate-governance-der-deutschen-bundesbank-945108",
-   "also": [],
-   "published_at": "2026-12-03T10:00:00.000Z",
-   "retrieved_at": "2026-12-05T15:44:57.006Z",
-   "created_at": "2026-12-05T15:44:57.006Z",
-   "evidence": {
-    "kind": "page",
-    "chars": 1473,
-    "truncated": false,
-    "hash": "511e2bf415d30f96"
-   },
-   "pipeline_version": "1.0.0",
-   "model": null,
-   "selection": {
-    "score": 2.9,
-    "why": {
-     "source": 0.9,
-     "categories": [
-      "zinsen",
-      "unternehmen"
-     ],
-     "core": false,
-     "fresh": false,
-     "sensational": false
-    }
-   },
-   "title": "Neuer Beauftragter für Corporate Governance der Deutschen Bundesbank",
-   "kurzfassung": null,
-   "facts": [
-    {
-     "text": null,
-     "quote": "Dezember 2026 zum Beauftragten für Corporate Governance der Bundesbank ernannt."
-    }
-   ],
-   "numbers": [],
-   "alltag": null,
-   "finanzwirkung": null,
-   "naechstes": null,
-   "categories": [
-    "zinsen",
-    "unternehmen"
-   ],
-   "regions": [],
-   "sectors": [],
-   "companies": [],
-   "dividend": {
-    "status": "nicht erwähnt"
-   },
-   "glossary": [],
-   "scenario_link": null,
-   "event_date": "2026-12-03",
-   "words": 0,
-   "length_ok": false,
-   "status": "kurzmeldung",
-   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
-  },
-  {
-   "id": "n-80f5ea0e4bc6",
-   "event_id": "e80f5ea0e4bc6",
-   "revision": 1,
-   "source": {
-    "id": "fao",
-    "name": "Ernährungs- und Landwirtschaftsorganisation der UN",
-    "short": "FAO",
-    "region": "Welt",
-    "license": "Wiedergabe mit Quellenangabe (FAO Copyright, CC BY-NC-SA 3.0 IGO)",
-    "license_url": "https://www.fao.org/contact-us/terms/en/"
-   },
-   "original_title": "FAO urges action on soil compaction to protect food production",
-   "url": "https://www.fao.org/newsroom/detail/fao-urges-action-on-soil-compaction-to-protect-food-production/en",
-   "also": [],
-   "published_at": "2026-12-03T12:00:00.000Z",
-   "retrieved_at": "2026-12-05T15:44:57.006Z",
-   "created_at": "2026-12-05T15:44:57.006Z",
-   "evidence": {
-    "kind": "page",
-    "chars": 5221,
-    "truncated": false,
-    "hash": "8dae13927012b34b"
-   },
-   "pipeline_version": "1.0.0",
-   "model": null,
-   "selection": {
-    "score": 2.8,
-    "why": {
-     "source": 0.8,
-     "categories": [
-      "lebensmittel",
-      "energie"
-     ],
-     "core": false,
-     "fresh": false,
-     "sensational": false
-    }
-   },
-   "title": "FAO urges action on soil compaction to protect food production",
-   "kurzfassung": null,
-   "facts": [
-    {
-     "text": null,
-     "quote": "Tashkent – The Food and Agriculture Organization of the United Nations (FAO) today called for action to tackle soil compaction, which can reduce crop yields by up to one-third, at the global celebration of World Soil Day 2026 in Tashkent."
-    }
-   ],
-   "numbers": [],
-   "alltag": null,
-   "finanzwirkung": null,
-   "naechstes": null,
-   "categories": [
-    "lebensmittel",
-    "energie"
-   ],
-   "regions": [],
-   "sectors": [],
-   "companies": [],
-   "dividend": {
-    "status": "nicht erwähnt"
-   },
-   "glossary": [],
-   "scenario_link": null,
-   "event_date": "2026-12-03",
-   "words": 0,
-   "length_ok": false,
-   "status": "kurzmeldung",
-   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
-  },
-  {
    "id": "n-3cd86e16ea4f",
    "event_id": "e3cd86e16ea4f",
    "revision": 1,
@@ -296,8 +158,8 @@
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
    "also": [],
    "published_at": "2026-12-04T08:15:00.000Z",
-   "retrieved_at": "2026-12-05T15:44:57.006Z",
-   "created_at": "2026-12-05T15:44:57.006Z",
+   "retrieved_at": "2026-12-06T15:46:14.560Z",
+   "created_at": "2026-12-06T15:46:14.560Z",
    "evidence": {
     "kind": "page",
     "chars": 13333,
@@ -332,6 +194,73 @@
    "naechstes": null,
    "categories": [
     "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-04",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-c991247f8576",
+   "event_id": "ec991247f8576",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+   "also": [],
+   "published_at": "2026-12-04T08:00:00.000Z",
+   "retrieved_at": "2026-12-06T15:46:14.560Z",
+   "created_at": "2026-12-06T15:46:14.560Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 5653,
+    "truncated": false,
+    "hash": "73d8a00d03a7eeec"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2,
+    "why": {
+     "source": 1,
+     "categories": [
+      "energie"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Quartal 2026 insgesamt 109,1 Milliarden Kilowattstunden Strom erzeugt und ins Netz eingespeist."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "energie"
    ],
    "regions": [],
    "sectors": [],

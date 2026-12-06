@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T15:46:14.560Z",
+ "result": "items",
+ "items": [
+  {
+   "id": "n-e0dc57c15fc0",
+   "event_id": "ee0dc57c15fc0",
+   "revision": 1,
+   "source": {
+    "id": "fao",
+    "name": "Ernährungs- und Landwirtschaftsorganisation der UN",
+    "short": "FAO",
+    "region": "Welt",
+    "license": "Wiedergabe mit Quellenangabe (FAO Copyright, CC BY-NC-SA 3.0 IGO)",
+    "license_url": "https://www.fao.org/contact-us/terms/en/"
+   },
+   "original_title": "FAO Food Price Index declines in November, led by maize and sugar prices",
+   "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en",
+   "also": [],
+   "published_at": "2026-12-04T12:00:00.000Z",
+   "retrieved_at": "2026-12-06T15:46:14.560Z",
+   "created_at": "2026-12-06T15:46:14.560Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 6254,
+    "truncated": false,
+    "hash": "d927e5167550ee3e"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 3.8,
+    "why": {
+     "source": 0.8,
+     "categories": [
+      "lebensmittel",
+      "preise"
+     ],
+     "core": true,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "FAO Food Price Index declines in November, led by maize and sugar prices",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Rome – The benchmark index of world food commodity prices declined in November, led by lower cereal and sugar quotations, according to new data released today by the Food and Agriculture Organization of the United Nations (FAO)."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "lebensmittel",
+    "preise"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-04",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-f4bf74086225",
+   "event_id": "ef4bf74086225",
+   "revision": 1,
+   "source": {
+    "id": "eurostat",
+    "name": "Eurostat",
+    "short": "Eurostat",
+    "region": "EU/Euroraum",
+    "license": "Weiterverwendung mit Quellenangabe (Eurostat Copyright Notice)",
+    "license_url": "https://ec.europa.eu/eurostat/about-us/policies/copyright"
+   },
+   "original_title": "Volume of retail trade up by 0.4% in the euro area and by 0.3% in the EU",
+   "url": "https://ec.europa.eu/eurostat/product?code=4-04122026-ap",
+   "also": [],
+   "published_at": "2026-12-04T10:00:00.000Z",
+   "retrieved_at": "2026-12-06T15:46:14.560Z",
+   "created_at": "2026-12-06T15:46:14.560Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 11368,
+    "truncated": false,
+    "hash": "f511e7b8c382debc"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 3,
+    "why": {
+     "source": 1,
+     "categories": [
+      "lebensmittel",
+      "industrie"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Volume of retail trade up by 0.4% in the euro area and by 0.3% in the EU",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Printing can have negative environmental impacts due to paper waste."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "lebensmittel",
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-04",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-3cd86e16ea4f",
+   "event_id": "e3cd86e16ea4f",
+   "revision": 1,
+   "source": {
+    "id": "ecb",
+    "name": "Europäische Zentralbank",
+    "short": "EZB",
+    "region": "Euroraum",
+    "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+    "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+   },
+   "original_title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "also": [],
+   "published_at": "2026-12-04T08:15:00.000Z",
+   "retrieved_at": "2026-12-06T15:46:14.560Z",
+   "created_at": "2026-12-06T15:46:14.560Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 13333,
+    "truncated": false,
+    "hash": "a7a68769034539d7"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2,
+    "why": {
+     "source": 1,
+     "categories": [
+      "industrie"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Until recently, the debate surrounding artificial intelligence (AI) centred on whether the technology would deliver measurable benefits."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-04",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-c991247f8576",
+   "event_id": "ec991247f8576",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+   "also": [],
+   "published_at": "2026-12-04T08:00:00.000Z",
+   "retrieved_at": "2026-12-06T15:46:14.560Z",
+   "created_at": "2026-12-06T15:46:14.560Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 5653,
+    "truncated": false,
+    "hash": "73d8a00d03a7eeec"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2,
+    "why": {
+     "source": 1,
+     "categories": [
+      "energie"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Quartal 2026 insgesamt 109,1 Milliarden Kilowattstunden Strom erzeugt und ins Netz eingespeist."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "energie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-04",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  }
+ ],
+ "held": []
+}

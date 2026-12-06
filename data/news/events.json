@@ -121,7 +121,8 @@
   "ec.europa.eu/eurostat/product?code=4-04122026-ap": "ef4bf74086225",
   "bundesbank.de/de/presse/pressemitteilungen/neuer-beauftragter-fuer-corporate-governance-der-deutschen-bundesbank-945108": "e04f75473d305",
   "fao.org/newsroom/detail/fao-urges-action-on-soil-compaction-to-protect-food-production/en": "e80f5ea0e4bc6",
-  "ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html": "e3cd86e16ea4f"
+  "ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html": "e3cd86e16ea4f",
+  "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html": "ec991247f8576"
  },
  "events": {
   "ebd4c87ff6729": {
@@ -11089,7 +11090,7 @@
    "revision": 1,
    "evidence_hash": "d927e5167550ee3e",
    "first_seen_at": "2026-12-04T14:58:42.185Z",
-   "last_seen_at": "2026-12-05T15:44:57.006Z",
+   "last_seen_at": "2026-12-06T15:46:14.560Z",
    "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en",
    "article": {
     "id": "n-e0dc57c15fc0",
@@ -11107,8 +11108,8 @@
     "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en",
     "also": [],
     "published_at": "2026-12-04T12:00:00.000Z",
-    "retrieved_at": "2026-12-05T15:44:57.006Z",
-    "created_at": "2026-12-05T15:44:57.006Z",
+    "retrieved_at": "2026-12-06T15:46:14.560Z",
+    "created_at": "2026-12-06T15:46:14.560Z",
     "evidence": {
      "kind": "page",
      "chars": 6254,
@@ -11166,7 +11167,7 @@
    "revision": 1,
    "evidence_hash": "f511e7b8c382debc",
    "first_seen_at": "2026-12-04T14:58:42.185Z",
-   "last_seen_at": "2026-12-05T15:44:57.006Z",
+   "last_seen_at": "2026-12-06T15:46:14.560Z",
    "url": "https://ec.europa.eu/eurostat/product?code=4-04122026-ap",
    "article": {
     "id": "n-f4bf74086225",
@@ -11184,8 +11185,8 @@
     "url": "https://ec.europa.eu/eurostat/product?code=4-04122026-ap",
     "also": [],
     "published_at": "2026-12-04T10:00:00.000Z",
-    "retrieved_at": "2026-12-05T15:44:57.006Z",
-    "created_at": "2026-12-05T15:44:57.006Z",
+    "retrieved_at": "2026-12-06T15:46:14.560Z",
+    "created_at": "2026-12-06T15:46:14.560Z",
     "evidence": {
      "kind": "page",
      "chars": 11368,
@@ -11397,7 +11398,7 @@
    "revision": 1,
    "evidence_hash": "a7a68769034539d7",
    "first_seen_at": "2026-12-04T14:58:42.185Z",
-   "last_seen_at": "2026-12-05T15:44:57.006Z",
+   "last_seen_at": "2026-12-06T15:46:14.560Z",
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
    "article": {
     "id": "n-3cd86e16ea4f",
@@ -11415,8 +11416,8 @@
     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
     "also": [],
     "published_at": "2026-12-04T08:15:00.000Z",
-    "retrieved_at": "2026-12-05T15:44:57.006Z",
-    "created_at": "2026-12-05T15:44:57.006Z",
+    "retrieved_at": "2026-12-06T15:46:14.560Z",
+    "created_at": "2026-12-06T15:46:14.560Z",
     "evidence": {
      "kind": "page",
      "chars": 13333,
@@ -11451,6 +11452,81 @@
     "naechstes": null,
     "categories": [
      "industrie"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-04",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "ec991247f8576": {
+   "revision": 1,
+   "evidence_hash": "73d8a00d03a7eeec",
+   "first_seen_at": "2026-12-06T15:46:14.560Z",
+   "last_seen_at": "2026-12-06T15:46:14.560Z",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+   "article": {
+    "id": "n-c991247f8576",
+    "event_id": "ec991247f8576",
+    "revision": 1,
+    "source": {
+     "id": "destatis",
+     "name": "Statistisches Bundesamt",
+     "short": "Destatis",
+     "region": "Deutschland",
+     "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+     "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+    },
+    "original_title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+    "also": [],
+    "published_at": "2026-12-04T08:00:00.000Z",
+    "retrieved_at": "2026-12-06T15:46:14.560Z",
+    "created_at": "2026-12-06T15:46:14.560Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 5653,
+     "truncated": false,
+     "hash": "73d8a00d03a7eeec"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 2,
+     "why": {
+      "source": 1,
+      "categories": [
+       "energie"
+      ],
+      "core": false,
+      "fresh": false,
+      "sensational": false
+     }
+    },
+    "title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "Quartal 2026 insgesamt 109,1 Milliarden Kilowattstunden Strom erzeugt und ins Netz eingespeist."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "energie"
     ],
     "regions": [],
     "sectors": [],
