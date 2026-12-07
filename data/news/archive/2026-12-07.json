@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T19:50:10.119Z",
+ "result": "items",
+ "items": [
+  {
+   "id": "n-9c621d6a320f",
+   "event_id": "e9c621d6a320f",
+   "revision": 1,
+   "source": {
+    "id": "eurostat",
+    "name": "Eurostat",
+    "short": "Eurostat",
+    "region": "EU/Euroraum",
+    "license": "Weiterverwendung mit Quellenangabe (Eurostat Copyright Notice)",
+    "license_url": "https://ec.europa.eu/eurostat/about-us/policies/copyright"
+   },
+   "original_title": "GDP up by 0.4% and employment stable in the euro area",
+   "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap",
+   "also": [],
+   "published_at": "2026-12-07T10:00:00.000Z",
+   "retrieved_at": "2026-12-07T19:50:10.119Z",
+   "created_at": "2026-12-07T19:50:10.119Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 13181,
+    "truncated": false,
+    "hash": "400c933e3c0e1262"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 4.5,
+    "why": {
+     "source": 1,
+     "categories": [
+      "preise",
+      "industrie"
+     ],
+     "core": true,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "GDP up by 0.4% and employment stable in the euro area",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Printing can have negative environmental impacts due to paper waste."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "preise",
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-07",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-dfbf22bd043c",
+   "event_id": "edfbf22bd043c",
+   "revision": 1,
+   "source": {
+    "id": "eia",
+    "name": "U.S. Energy Information Administration",
+    "short": "EIA",
+    "region": "USA/Welt",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.eia.gov/about/copyrights_reuse.php"
+   },
+   "original_title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+   "also": [],
+   "published_at": "2026-12-07T14:00:00.000Z",
+   "retrieved_at": "2026-12-07T19:50:10.119Z",
+   "created_at": "2026-12-07T19:50:10.119Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 7846,
+    "truncated": false,
+    "hash": "1c324c1f99db6ae8"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 3.3,
+    "why": {
+     "source": 0.8,
+     "categories": [
+      "energie",
+      "industrie"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Barrels per calendar day capacity represents the operator’s estimate of the input volume a unit can process in a 24-hour period under usual operating conditions."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "energie",
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-07",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-eb564382a75e",
+   "event_id": "eeb564382a75e",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026: -3,1 % zum Vormonat",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html",
+   "also": [],
+   "published_at": "2026-12-07T07:00:00.000Z",
+   "retrieved_at": "2026-12-07T19:50:10.119Z",
+   "created_at": "2026-12-07T19:50:10.119Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 5332,
+    "truncated": false,
+    "hash": "0439f401423c912c"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.5,
+    "why": {
+     "source": 1,
+     "categories": [
+      "industrie"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026: -3,1 % zum Vormonat",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "WIESBADEN – Der reale (preisbereinigte) Auftragseingang im Verarbeitenden Gewerbe ist nach vorläufigen Angaben des Statistischen Bundesamtes (Destatis) im Oktober 2026 gegenüber September 2026 saison- und kalenderbereinigt um 3,1 % gesunken."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-07",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-e7900014431f",
+   "event_id": "ee7900014431f",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Anteil der Jobs mit Niedriglohn im April 2026 auf knapp 13 % gesunken",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_425_623.html",
+   "also": [],
+   "published_at": "2026-12-07T07:00:00.000Z",
+   "retrieved_at": "2026-12-07T19:50:10.119Z",
+   "created_at": "2026-12-07T19:50:10.119Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 4316,
+    "truncated": false,
+    "hash": "6021b3ab4bbd83c4"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.5,
+    "why": {
+     "source": 1,
+     "categories": [
+      "preise"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Anteil der Jobs mit Niedriglohn im April 2026 auf knapp 13 % gesunken",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "WIESBADEN – Rund 5,1 Millionen Jobs zählten im April 2026 zum Niedriglohnsektor."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "preise"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-07",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  }
+ ],
+ "held": []
+}
