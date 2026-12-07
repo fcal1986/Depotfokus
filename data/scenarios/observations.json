@@ -655,7 +655,7 @@
    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bssi_m_r2?format=JSON&lang=EN&geo=EA21&sinceTimePeriod=2023-12&indic=BS-ESI-I&s_adj=SA",
    "source_updated_at": "2026-11-27T10:00:00.000Z",
    "geo_used": "EA21",
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -841,14 +841,19 @@
      ]
     },
     "2026-Q2": {
-     "v": 0.6,
-     "rev": 1,
+     "v": 0.7,
+     "rev": 2,
      "first_seen_at": "2026-10-09T11:00:01.098Z",
      "history": [
       {
        "v": 0.6,
        "rev": 1,
        "seen_at": "2026-10-09T11:00:01.098Z"
+      },
+      {
+       "v": 0.7,
+       "rev": 2,
+       "seen_at": "2026-12-07T17:00:02.230Z"
       }
      ]
     },
@@ -866,9 +871,9 @@
     }
    },
    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=EN&geo=EA21&sinceTimePeriod=2023-Q1&unit=CLV_PCH_PRE&s_adj=SCA&na_item=B1GQ",
-   "source_updated_at": "2026-11-30T10:00:00.000Z",
+   "source_updated_at": "2026-12-07T10:00:00.000Z",
    "geo_used": "EA21",
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -1320,12 +1325,24 @@
        "seen_at": "2026-11-09T13:54:22.594Z"
       }
      ]
+    },
+    "2026-11": {
+     "v": 3.7,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 3.7,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
     }
    },
    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&lang=EN&geo=EA&sinceTimePeriod=2023-12&unit=RCH_A&coicop18=TOTAL",
-   "source_updated_at": "2026-11-18T10:00:00.000Z",
+   "source_updated_at": "2026-12-01T10:00:00.000Z",
    "geo_used": "EA",
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -1782,12 +1799,24 @@
        "seen_at": "2026-11-23T15:58:33.790Z"
       }
      ]
+    },
+    "2026-11": {
+     "v": 2.4,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 2.4,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
     }
    },
    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&lang=EN&geo=EA&sinceTimePeriod=2023-12&unit=RCH_A&coicop18=TOT_X_NRG_FOOD",
-   "source_updated_at": "2026-11-18T10:00:00.000Z",
+   "source_updated_at": "2026-12-01T10:00:00.000Z",
    "geo_used": "EA",
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -2396,7 +2425,7 @@
    "source_url": "https://fred.stlouisfed.org/series/PCEPILFE",
    "source_updated_at": "2026-11-25T13:42:53.000Z",
    "geo_used": null,
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -3490,26 +3519,15 @@
    "source_updated_at": "2026-11-30T00:35:33.000Z",
    "geo_used": "U2 (Euroraum, wechselnde Zusammensetzung)",
    "last_success_at": "2026-11-30T16:55:24.740Z",
-   "last_fetch_status": "ok",
-   "last_error": null
+   "last_fetch_status": "failed",
+   "last_error": "HTTP 503",
+   "last_failure_at": "2026-12-07T17:00:02.230Z"
   },
   "BRENT_YOY": {
    "adapter": "fred",
    "ref": "POILBREUSDM",
    "frequency": "M",
    "obs": {
-    "2022-10": {
-     "v": 93.71857142857144,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 93.71857142857144,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
     "2022-11": {
      "v": 90.93863636363636,
      "rev": 1,
@@ -4063,22 +4081,39 @@
      ]
     },
     "2026-09": {
-     "v": 102.0180952380952,
-     "rev": 1,
+     "v": 102.0881818182,
+     "rev": 2,
      "first_seen_at": "2026-10-26T11:07:52.271Z",
      "history": [
       {
        "v": 102.0180952380952,
        "rev": 1,
        "seen_at": "2026-10-26T11:07:52.271Z"
+      },
+      {
+       "v": 102.0881818182,
+       "rev": 2,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-10": {
+     "v": 108.4127272727,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 108.4127272727,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
       }
      ]
     }
    },
    "source_url": "https://fred.stlouisfed.org/series/POILBREUSDM",
-   "source_updated_at": "2026-10-22T19:26:43.000Z",
+   "source_updated_at": "2026-12-01T16:58:43.000Z",
    "geo_used": null,
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -4087,18 +4122,6 @@
    "ref": "PNGASEUUSDM",
    "frequency": "M",
    "obs": {
-    "2022-10": {
-     "v": 20.80663685,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 20.80663685,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
     "2022-11": {
      "v": 28.79080462,
      "rev": 1,
@@ -4662,12 +4685,24 @@
        "seen_at": "2026-10-26T11:07:52.271Z"
       }
      ]
+    },
+    "2026-10": {
+     "v": 28.626,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 28.626,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
     }
    },
    "source_url": "https://fred.stlouisfed.org/series/PNGASEUUSDM",
-   "source_updated_at": "2026-10-22T19:26:44.000Z",
+   "source_updated_at": "2026-12-01T16:58:48.000Z",
    "geo_used": null,
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -6351,74 +6386,15 @@
    "source_updated_at": "2026-11-30T14:46:40.000Z",
    "geo_used": "U2 (Euroraum, wechselnde Zusammensetzung)",
    "last_success_at": "2026-11-30T16:55:24.740Z",
-   "last_fetch_status": "ok",
-   "last_error": null
+   "last_fetch_status": "failed",
+   "last_error": "HTTP 503",
+   "last_failure_at": "2026-12-07T17:00:02.230Z"
   },
   "EA_HY_OAS": {
    "adapter": "fred",
    "ref": "BAMLHE00EHYIOAS",
    "frequency": "D",
    "obs": {
-    "2026-07-27": {
-     "v": 2.58,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.58,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-28": {
-     "v": 2.61,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.61,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-29": {
-     "v": 2.64,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.64,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-30": {
-     "v": 2.65,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.65,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-31": {
-     "v": 2.65,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.65,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
     "2026-08-03": {
      "v": 2.67,
      "rev": 1,
@@ -7438,12 +7414,72 @@
        "seen_at": "2026-11-30T16:55:24.740Z"
       }
      ]
+    },
+    "2026-11-30": {
+     "v": 3.59,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 3.59,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-01": {
+     "v": 3.51,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 3.51,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-02": {
+     "v": 3.49,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 3.49,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-03": {
+     "v": 3.51,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 3.51,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-04": {
+     "v": 3.57,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 3.57,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
     }
    },
    "source_url": "https://fred.stlouisfed.org/series/BAMLHE00EHYIOAS",
-   "source_updated_at": "2026-11-30T15:28:08.000Z",
+   "source_updated_at": "2026-12-07T15:20:38.000Z",
    "geo_used": null,
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -7452,66 +7488,6 @@
    "ref": "BAMLH0A0HYM2",
    "frequency": "D",
    "obs": {
-    "2026-07-27": {
-     "v": 2.81,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.81,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-28": {
-     "v": 2.84,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.84,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-29": {
-     "v": 2.87,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.87,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-30": {
-     "v": 2.84,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.84,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-31": {
-     "v": 2.85,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.85,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
     "2026-08-03": {
      "v": 2.78,
      "rev": 1,
@@ -8531,12 +8507,72 @@
        "seen_at": "2026-11-30T16:55:24.740Z"
       }
      ]
+    },
+    "2026-11-30": {
+     "v": 3.6,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 3.6,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-01": {
+     "v": 3.51,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 3.51,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-02": {
+     "v": 3.48,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 3.48,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-03": {
+     "v": 3.48,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 3.48,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-04": {
+     "v": 3.55,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 3.55,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
     }
    },
    "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-   "source_updated_at": "2026-11-30T15:21:41.000Z",
+   "source_updated_at": "2026-12-07T15:15:55.000Z",
    "geo_used": null,
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -8545,66 +8581,6 @@
    "ref": "VIXCLS",
    "frequency": "D",
    "obs": {
-    "2026-07-27": {
-     "v": 18.67,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 18.67,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-28": {
-     "v": 18.21,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 18.21,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-29": {
-     "v": 20.66,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 20.66,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-30": {
-     "v": 17.09,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 17.09,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-07-31": {
-     "v": 15.99,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 15.99,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
     "2026-08-03": {
      "v": 15.86,
      "rev": 1,
@@ -9624,12 +9600,72 @@
        "seen_at": "2026-11-30T16:55:24.740Z"
       }
      ]
+    },
+    "2026-11-30": {
+     "v": 21.96,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 21.96,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-01": {
+     "v": 19.26,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 19.26,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-02": {
+     "v": 18.38,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 18.38,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-03": {
+     "v": 18.46,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 18.46,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
+    },
+    "2026-12-04": {
+     "v": 21.67,
+     "rev": 1,
+     "first_seen_at": "2026-12-07T17:00:02.230Z",
+     "history": [
+      {
+       "v": 21.67,
+       "rev": 1,
+       "seen_at": "2026-12-07T17:00:02.230Z"
+      }
+     ]
     }
    },
    "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
-   "source_updated_at": "2026-11-30T14:38:30.000Z",
+   "source_updated_at": "2026-12-07T14:38:37.000Z",
    "geo_used": null,
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -9834,7 +9870,7 @@
    "source_url": "https://fred.stlouisfed.org/series/CP",
    "source_updated_at": "2026-11-25T13:56:56.000Z",
    "geo_used": null,
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -10044,7 +10080,7 @@
    "source_url": "https://fred.stlouisfed.org/series/A679RC1Q027SBEA",
    "source_updated_at": "2026-11-25T13:55:30.000Z",
    "geo_used": null,
-   "last_success_at": "2026-11-30T16:55:24.740Z",
+   "last_success_at": "2026-12-07T17:00:02.230Z",
    "last_fetch_status": "ok",
    "last_error": null
   }
