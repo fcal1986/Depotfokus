@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "generated_at": "2026-12-07T19:50:10.119Z",
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T18:41:34.063Z",
  "result": "items",
  "note": null,
  "items": [
@@ -20,8 +20,8 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap",
    "also": [],
    "published_at": "2026-12-07T10:00:00.000Z",
-   "retrieved_at": "2026-12-07T19:50:10.119Z",
-   "created_at": "2026-12-07T19:50:10.119Z",
+   "retrieved_at": "2026-12-08T18:41:34.063Z",
+   "created_at": "2026-12-08T18:41:34.063Z",
    "evidence": {
     "kind": "page",
     "chars": 13181,
@@ -31,7 +31,7 @@
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 4.5,
+    "score": 4,
     "why": {
      "source": 1,
      "categories": [
@@ -39,7 +39,7 @@
       "industrie"
      ],
      "core": true,
-     "fresh": true,
+     "fresh": false,
      "sensational": false
     }
    },
@@ -74,6 +74,207 @@
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
+   "id": "n-9260028237fa",
+   "event_id": "e9260028237fa",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Erzeugung von Hühnerfleisch von Januar bis September 2026 um 3,7 % gegenüber Vorjahreszeitraum gestiegen",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N086_51_61.html",
+   "also": [],
+   "published_at": "2026-12-08T07:00:00.000Z",
+   "retrieved_at": "2026-12-08T18:41:34.063Z",
+   "created_at": "2026-12-08T18:41:34.063Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 6329,
+    "truncated": false,
+    "hash": "9a66c46e2552c826"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.5,
+    "why": {
+     "source": 1,
+     "categories": [
+      "industrie"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Erzeugung von Hühnerfleisch von Januar bis September 2026 um 3,7 % gegenüber Vorjahreszeitraum gestiegen",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "WIESBADEN – Die Produktion von Hühnerfleisch in Deutschland ist zuletzt gestiegen."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-08",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-68297ada9873",
+   "event_id": "e68297ada9873",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Produktion im Oktober 2026: -2,8 % zum Vormonat",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html",
+   "also": [],
+   "published_at": "2026-12-08T07:00:00.000Z",
+   "retrieved_at": "2026-12-08T18:41:34.063Z",
+   "created_at": "2026-12-08T18:41:34.063Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 6514,
+    "truncated": false,
+    "hash": "7aa1626d034a889c"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.5,
+    "why": {
+     "source": 1,
+     "categories": [
+      "industrie"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Produktion im Oktober 2026: -2,8 % zum Vormonat",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "WIESBADEN – Die reale (preisbereinigte) Produktion im Produzierenden Gewerbe ist nach vorläufigen Angaben des Statistischen Bundesamtes (Destatis) im Oktober 2026 gegenüber September 2026 saison- und kalenderbereinigt um 2,8 % gesunken."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-08",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-5b0836f9deb1",
+   "event_id": "e5b0836f9deb1",
+   "revision": 1,
+   "source": {
+    "id": "bea",
+    "name": "U.S. Bureau of Economic Analysis",
+    "short": "BEA",
+    "region": "USA",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.bea.gov/help/guidelines-for-citing-bea"
+   },
+   "original_title": "U.S. International Trade in Goods and Services, October 2026",
+   "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+   "also": [],
+   "published_at": "2026-12-08T13:30:00.000Z",
+   "retrieved_at": "2026-12-08T18:41:34.063Z",
+   "created_at": "2026-12-08T18:41:34.063Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 14000,
+    "truncated": true,
+    "hash": "830195f1b25e32a3"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.4,
+    "why": {
+     "source": 0.9,
+     "categories": [
+      "industrie"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "U.S. International Trade in Goods and Services, October 2026",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Bureau of Economic Analysis announced today that the goods and services deficit was $120.3 billion in October, up $15.7 billion from $104.5 billion in September, revised."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-08",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
    "id": "n-dfbf22bd043c",
    "event_id": "edfbf22bd043c",
    "revision": 1,
@@ -85,12 +286,12 @@
     "license": "US-Bundesbehörde, gemeinfrei",
     "license_url": "https://www.eia.gov/about/copyrights_reuse.php"
    },
-   "original_title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+   "original_title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
    "also": [],
-   "published_at": "2026-12-07T14:00:00.000Z",
-   "retrieved_at": "2026-12-07T19:50:10.119Z",
-   "created_at": "2026-12-07T19:50:10.119Z",
+   "published_at": "2026-12-08T14:00:00.000Z",
+   "retrieved_at": "2026-12-08T18:41:34.063Z",
+   "created_at": "2026-12-08T18:41:34.063Z",
    "evidence": {
     "kind": "page",
     "chars": 7846,
@@ -100,19 +301,18 @@
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 3.3,
+    "score": 2.3,
     "why": {
      "source": 0.8,
      "categories": [
-      "energie",
-      "industrie"
+      "energie"
      ],
      "core": false,
      "fresh": true,
      "sensational": false
     }
    },
-   "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+   "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
    "kurzfassung": null,
    "facts": [
     {
@@ -125,8 +325,7 @@
    "finanzwirkung": null,
    "naechstes": null,
    "categories": [
-    "energie",
-    "industrie"
+    "energie"
    ],
    "regions": [],
    "sectors": [],
@@ -136,141 +335,7 @@
    },
    "glossary": [],
    "scenario_link": null,
-   "event_date": "2026-12-07",
-   "words": 0,
-   "length_ok": false,
-   "status": "kurzmeldung",
-   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
-  },
-  {
-   "id": "n-eb564382a75e",
-   "event_id": "eeb564382a75e",
-   "revision": 1,
-   "source": {
-    "id": "destatis",
-    "name": "Statistisches Bundesamt",
-    "short": "Destatis",
-    "region": "Deutschland",
-    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
-    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
-   },
-   "original_title": "Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026: -3,1 % zum Vormonat",
-   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html",
-   "also": [],
-   "published_at": "2026-12-07T07:00:00.000Z",
-   "retrieved_at": "2026-12-07T19:50:10.119Z",
-   "created_at": "2026-12-07T19:50:10.119Z",
-   "evidence": {
-    "kind": "page",
-    "chars": 5332,
-    "truncated": false,
-    "hash": "0439f401423c912c"
-   },
-   "pipeline_version": "1.0.0",
-   "model": null,
-   "selection": {
-    "score": 2.5,
-    "why": {
-     "source": 1,
-     "categories": [
-      "industrie"
-     ],
-     "core": false,
-     "fresh": true,
-     "sensational": false
-    }
-   },
-   "title": "Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026: -3,1 % zum Vormonat",
-   "kurzfassung": null,
-   "facts": [
-    {
-     "text": null,
-     "quote": "WIESBADEN – Der reale (preisbereinigte) Auftragseingang im Verarbeitenden Gewerbe ist nach vorläufigen Angaben des Statistischen Bundesamtes (Destatis) im Oktober 2026 gegenüber September 2026 saison- und kalenderbereinigt um 3,1 % gesunken."
-    }
-   ],
-   "numbers": [],
-   "alltag": null,
-   "finanzwirkung": null,
-   "naechstes": null,
-   "categories": [
-    "industrie"
-   ],
-   "regions": [],
-   "sectors": [],
-   "companies": [],
-   "dividend": {
-    "status": "nicht erwähnt"
-   },
-   "glossary": [],
-   "scenario_link": null,
-   "event_date": "2026-12-07",
-   "words": 0,
-   "length_ok": false,
-   "status": "kurzmeldung",
-   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
-  },
-  {
-   "id": "n-e7900014431f",
-   "event_id": "ee7900014431f",
-   "revision": 1,
-   "source": {
-    "id": "destatis",
-    "name": "Statistisches Bundesamt",
-    "short": "Destatis",
-    "region": "Deutschland",
-    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
-    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
-   },
-   "original_title": "Anteil der Jobs mit Niedriglohn im April 2026 auf knapp 13 % gesunken",
-   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_425_623.html",
-   "also": [],
-   "published_at": "2026-12-07T07:00:00.000Z",
-   "retrieved_at": "2026-12-07T19:50:10.119Z",
-   "created_at": "2026-12-07T19:50:10.119Z",
-   "evidence": {
-    "kind": "page",
-    "chars": 4316,
-    "truncated": false,
-    "hash": "6021b3ab4bbd83c4"
-   },
-   "pipeline_version": "1.0.0",
-   "model": null,
-   "selection": {
-    "score": 2.5,
-    "why": {
-     "source": 1,
-     "categories": [
-      "preise"
-     ],
-     "core": false,
-     "fresh": true,
-     "sensational": false
-    }
-   },
-   "title": "Anteil der Jobs mit Niedriglohn im April 2026 auf knapp 13 % gesunken",
-   "kurzfassung": null,
-   "facts": [
-    {
-     "text": null,
-     "quote": "WIESBADEN – Rund 5,1 Millionen Jobs zählten im April 2026 zum Niedriglohnsektor."
-    }
-   ],
-   "numbers": [],
-   "alltag": null,
-   "finanzwirkung": null,
-   "naechstes": null,
-   "categories": [
-    "preise"
-   ],
-   "regions": [],
-   "sectors": [],
-   "companies": [],
-   "dividend": {
-    "status": "nicht erwähnt"
-   },
-   "glossary": [],
-   "scenario_link": null,
-   "event_date": "2026-12-07",
+   "event_date": "2026-12-08",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",
