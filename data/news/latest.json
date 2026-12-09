@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-08T18:41:34.063Z",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T21:15:47.106Z",
  "result": "items",
  "note": null,
  "items": [
@@ -20,8 +20,8 @@
    "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap",
    "also": [],
    "published_at": "2026-12-07T10:00:00.000Z",
-   "retrieved_at": "2026-12-08T18:41:34.063Z",
-   "created_at": "2026-12-08T18:41:34.063Z",
+   "retrieved_at": "2026-12-09T21:15:47.106Z",
+   "created_at": "2026-12-09T21:15:47.106Z",
    "evidence": {
     "kind": "page",
     "chars": 13181,
@@ -74,170 +74,37 @@
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-9260028237fa",
-   "event_id": "e9260028237fa",
+   "id": "n-ff948c083b1f",
+   "event_id": "eff948c083b1f",
    "revision": 1,
    "source": {
-    "id": "destatis",
-    "name": "Statistisches Bundesamt",
-    "short": "Destatis",
-    "region": "Deutschland",
-    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
-    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+    "id": "ecb",
+    "name": "Europäische Zentralbank",
+    "short": "EZB",
+    "region": "Euroraum",
+    "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+    "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
    },
-   "original_title": "Erzeugung von Hühnerfleisch von Januar bis September 2026 um 3,7 % gegenüber Vorjahreszeitraum gestiegen",
-   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N086_51_61.html",
+   "original_title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
    "also": [],
-   "published_at": "2026-12-08T07:00:00.000Z",
-   "retrieved_at": "2026-12-08T18:41:34.063Z",
-   "created_at": "2026-12-08T18:41:34.063Z",
-   "evidence": {
-    "kind": "page",
-    "chars": 6329,
-    "truncated": false,
-    "hash": "9a66c46e2552c826"
-   },
-   "pipeline_version": "1.0.0",
-   "model": null,
-   "selection": {
-    "score": 2.5,
-    "why": {
-     "source": 1,
-     "categories": [
-      "industrie"
-     ],
-     "core": false,
-     "fresh": true,
-     "sensational": false
-    }
-   },
-   "title": "Erzeugung von Hühnerfleisch von Januar bis September 2026 um 3,7 % gegenüber Vorjahreszeitraum gestiegen",
-   "kurzfassung": null,
-   "facts": [
-    {
-     "text": null,
-     "quote": "WIESBADEN – Die Produktion von Hühnerfleisch in Deutschland ist zuletzt gestiegen."
-    }
-   ],
-   "numbers": [],
-   "alltag": null,
-   "finanzwirkung": null,
-   "naechstes": null,
-   "categories": [
-    "industrie"
-   ],
-   "regions": [],
-   "sectors": [],
-   "companies": [],
-   "dividend": {
-    "status": "nicht erwähnt"
-   },
-   "glossary": [],
-   "scenario_link": null,
-   "event_date": "2026-12-08",
-   "words": 0,
-   "length_ok": false,
-   "status": "kurzmeldung",
-   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
-  },
-  {
-   "id": "n-68297ada9873",
-   "event_id": "e68297ada9873",
-   "revision": 1,
-   "source": {
-    "id": "destatis",
-    "name": "Statistisches Bundesamt",
-    "short": "Destatis",
-    "region": "Deutschland",
-    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
-    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
-   },
-   "original_title": "Produktion im Oktober 2026: -2,8 % zum Vormonat",
-   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html",
-   "also": [],
-   "published_at": "2026-12-08T07:00:00.000Z",
-   "retrieved_at": "2026-12-08T18:41:34.063Z",
-   "created_at": "2026-12-08T18:41:34.063Z",
-   "evidence": {
-    "kind": "page",
-    "chars": 6514,
-    "truncated": false,
-    "hash": "7aa1626d034a889c"
-   },
-   "pipeline_version": "1.0.0",
-   "model": null,
-   "selection": {
-    "score": 2.5,
-    "why": {
-     "source": 1,
-     "categories": [
-      "industrie"
-     ],
-     "core": false,
-     "fresh": true,
-     "sensational": false
-    }
-   },
-   "title": "Produktion im Oktober 2026: -2,8 % zum Vormonat",
-   "kurzfassung": null,
-   "facts": [
-    {
-     "text": null,
-     "quote": "WIESBADEN – Die reale (preisbereinigte) Produktion im Produzierenden Gewerbe ist nach vorläufigen Angaben des Statistischen Bundesamtes (Destatis) im Oktober 2026 gegenüber September 2026 saison- und kalenderbereinigt um 2,8 % gesunken."
-    }
-   ],
-   "numbers": [],
-   "alltag": null,
-   "finanzwirkung": null,
-   "naechstes": null,
-   "categories": [
-    "industrie"
-   ],
-   "regions": [],
-   "sectors": [],
-   "companies": [],
-   "dividend": {
-    "status": "nicht erwähnt"
-   },
-   "glossary": [],
-   "scenario_link": null,
-   "event_date": "2026-12-08",
-   "words": 0,
-   "length_ok": false,
-   "status": "kurzmeldung",
-   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
-  },
-  {
-   "id": "n-5b0836f9deb1",
-   "event_id": "e5b0836f9deb1",
-   "revision": 1,
-   "source": {
-    "id": "bea",
-    "name": "U.S. Bureau of Economic Analysis",
-    "short": "BEA",
-    "region": "USA",
-    "license": "US-Bundesbehörde, gemeinfrei",
-    "license_url": "https://www.bea.gov/help/guidelines-for-citing-bea"
-   },
-   "original_title": "U.S. International Trade in Goods and Services, October 2026",
-   "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-   "also": [],
-   "published_at": "2026-12-08T13:30:00.000Z",
-   "retrieved_at": "2026-12-08T18:41:34.063Z",
-   "created_at": "2026-12-08T18:41:34.063Z",
+   "published_at": "2026-12-09T17:30:00.000Z",
+   "retrieved_at": "2026-12-09T21:15:47.106Z",
+   "created_at": "2026-12-09T21:15:47.106Z",
    "evidence": {
     "kind": "page",
     "chars": 14000,
     "truncated": true,
-    "hash": "830195f1b25e32a3"
+    "hash": "10126341eb27b808"
    },
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 2.4,
+    "score": 3.5,
     "why": {
-     "source": 0.9,
+     "source": 1,
      "categories": [
+      "zinsen",
       "industrie"
      ],
      "core": false,
@@ -245,12 +112,12 @@
      "sensational": false
     }
    },
-   "title": "U.S. International Trade in Goods and Services, October 2026",
+   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
    "kurzfassung": null,
    "facts": [
     {
      "text": null,
-     "quote": "Bureau of Economic Analysis announced today that the goods and services deficit was $120.3 billion in October, up $15.7 billion from $104.5 billion in September, revised."
+     "quote": "This session on risk and megatrends for 2027 could hardly be timelier."
     }
    ],
    "numbers": [],
@@ -258,6 +125,7 @@
    "finanzwirkung": null,
    "naechstes": null,
    "categories": [
+    "zinsen",
     "industrie"
    ],
    "regions": [],
@@ -268,7 +136,7 @@
    },
    "glossary": [],
    "scenario_link": null,
-   "event_date": "2026-12-08",
+   "event_date": "2026-12-09",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",
@@ -277,7 +145,7 @@
   {
    "id": "n-dfbf22bd043c",
    "event_id": "edfbf22bd043c",
-   "revision": 1,
+   "revision": 2,
    "source": {
     "id": "eia",
     "name": "U.S. Energy Information Administration",
@@ -286,33 +154,36 @@
     "license": "US-Bundesbehörde, gemeinfrei",
     "license_url": "https://www.eia.gov/about/copyrights_reuse.php"
    },
-   "original_title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+   "original_title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
    "also": [],
-   "published_at": "2026-12-08T14:00:00.000Z",
-   "retrieved_at": "2026-12-08T18:41:34.063Z",
+   "published_at": "2026-12-07T14:00:00.000Z",
+   "retrieved_at": "2026-12-09T21:15:47.106Z",
    "created_at": "2026-12-08T18:41:34.063Z",
    "evidence": {
     "kind": "page",
-    "chars": 7846,
+    "chars": 7853,
     "truncated": false,
-    "hash": "1c324c1f99db6ae8"
+    "hash": "744cf379412ce02d"
    },
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 2.3,
+    "score": 2.8,
     "why": {
      "source": 0.8,
      "categories": [
-      "energie"
+      "energie",
+      "industrie"
      ],
      "core": false,
-     "fresh": true,
+     "fresh": false,
      "sensational": false
     }
    },
-   "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+   "revised_at": "2026-12-09T21:15:47.106Z",
+   "revision_note": "Die Quelle wurde seit der letzten Fassung geändert; Text und Belege neu geprüft.",
+   "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
    "kurzfassung": null,
    "facts": [
     {
@@ -325,7 +196,8 @@
    "finanzwirkung": null,
    "naechstes": null,
    "categories": [
-    "energie"
+    "energie",
+    "industrie"
    ],
    "regions": [],
    "sectors": [],
@@ -335,7 +207,133 @@
    },
    "glossary": [],
    "scenario_link": null,
-   "event_date": "2026-12-08",
+   "event_date": "2026-12-07",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-4c0ee1ae8954",
+   "event_id": "e4c0ee1ae8954",
+   "revision": 1,
+   "source": {
+    "id": "fed",
+    "name": "Federal Reserve",
+    "short": "Fed",
+    "region": "USA",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.federalreserve.gov/disclaimer.htm"
+   },
+   "original_title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "also": [],
+   "published_at": "2026-12-09T19:00:00.000Z",
+   "retrieved_at": "2026-12-09T21:15:47.106Z",
+   "created_at": "2026-12-09T21:15:47.106Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 1174,
+    "truncated": false,
+    "hash": "d329831b7c1eacec"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.5,
+    "why": {
+     "source": 1,
+     "categories": [],
+     "core": true,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Federal Reserve issues FOMC statement",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-09",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-1155354bc13c",
+   "event_id": "e1155354bc13c",
+   "revision": 1,
+   "source": {
+    "id": "fed",
+    "name": "Federal Reserve",
+    "short": "Fed",
+    "region": "USA",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.federalreserve.gov/disclaimer.htm"
+   },
+   "original_title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "also": [],
+   "published_at": "2026-12-09T19:00:00.000Z",
+   "retrieved_at": "2026-12-09T21:15:47.106Z",
+   "created_at": "2026-12-09T21:15:47.106Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 568,
+    "truncated": false,
+    "hash": "cebef14577ebf447"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.5,
+    "why": {
+     "source": 1,
+     "categories": [],
+     "core": true,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "The attached tables and charts released on Wednesday summarize the economic projections made by Federal Open Market Committee participants in conjunction with the December 8-9 meeting."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-09",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",
