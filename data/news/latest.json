@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10T22:59:33.507Z",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T08:09:30.154Z",
  "result": "items",
  "note": null,
  "items": [
@@ -20,8 +20,8 @@
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
    "also": [],
    "published_at": "2026-12-10T07:00:00.000Z",
-   "retrieved_at": "2026-12-10T22:59:33.507Z",
-   "created_at": "2026-12-10T22:59:33.507Z",
+   "retrieved_at": "2026-12-11T08:09:30.154Z",
+   "created_at": "2026-12-11T08:09:30.154Z",
    "evidence": {
     "kind": "page",
     "chars": 10563,
@@ -31,7 +31,7 @@
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 4.5,
+    "score": 4,
     "why": {
      "source": 1,
      "categories": [
@@ -39,7 +39,7 @@
       "preise"
      ],
      "core": true,
-     "fresh": true,
+     "fresh": false,
      "sensational": false
     }
    },
@@ -74,8 +74,8 @@
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-76be54f3f006",
-   "event_id": "e76be54f3f006",
+   "id": "n-0866cc406c85",
+   "event_id": "e0866cc406c85",
    "revision": 1,
    "source": {
     "id": "destatis",
@@ -85,17 +85,17 @@
     "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
     "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
    },
-   "original_title": "Umsatz im zulassungspflichtigen Handwerk im 3. Quartal 2026: -1,0 % zum Vorjahresquartal",
-   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_432_53211.html",
+   "original_title": "Vom Abfall zum Energieträger: 83 % des Klärschlamms im Jahr 2025 verbrannt",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html",
    "also": [],
-   "published_at": "2026-12-10T07:00:00.000Z",
-   "retrieved_at": "2026-12-10T22:59:33.507Z",
-   "created_at": "2026-12-10T22:59:33.507Z",
+   "published_at": "2026-12-11T07:00:00.000Z",
+   "retrieved_at": "2026-12-11T08:09:30.154Z",
+   "created_at": "2026-12-11T08:09:30.154Z",
    "evidence": {
     "kind": "page",
-    "chars": 3798,
+    "chars": 3526,
     "truncated": false,
-    "hash": "aa63ea9b9dd19c01"
+    "hash": "588144fb92625c62"
    },
    "pipeline_version": "1.0.0",
    "model": null,
@@ -105,19 +105,19 @@
      "source": 1,
      "categories": [
       "lebensmittel",
-      "preise"
+      "energie"
      ],
      "core": false,
      "fresh": true,
      "sensational": false
     }
    },
-   "title": "Umsatz im zulassungspflichtigen Handwerk im 3. Quartal 2026: -1,0 % zum Vorjahresquartal",
+   "title": "Vom Abfall zum Energieträger: 83 % des Klärschlamms im Jahr 2025 verbrannt",
    "kurzfassung": null,
    "facts": [
     {
      "text": null,
-     "quote": "WIESBADEN – Der reale (preisbereinigte) Umsatz im zulassungspflichtigen Handwerk in Deutschland ist im 3."
+     "quote": "WIESBADEN – Im Jahr 2025 haben kommunale Kläranlagen in Deutschland rund 1,61 Millionen Tonnen Klärschlamm entsorgt, das waren 3,6 % weniger als im Vorjahr (2024: 1,67 Millionen Tonnen)."
     }
    ],
    "numbers": [],
@@ -126,7 +126,7 @@
    "naechstes": null,
    "categories": [
     "lebensmittel",
-    "preise"
+    "energie"
    ],
    "regions": [],
    "sectors": [],
@@ -136,7 +136,7 @@
    },
    "glossary": [],
    "scenario_link": null,
-   "event_date": "2026-12-10",
+   "event_date": "2026-12-11",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",
@@ -158,8 +158,8 @@
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
    "also": [],
    "published_at": "2026-12-09T17:30:00.000Z",
-   "retrieved_at": "2026-12-10T22:59:33.507Z",
-   "created_at": "2026-12-10T22:59:33.507Z",
+   "retrieved_at": "2026-12-11T08:09:30.154Z",
+   "created_at": "2026-12-11T08:09:30.154Z",
    "evidence": {
     "kind": "page",
     "chars": 14000,
@@ -227,8 +227,8 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
    "also": [],
    "published_at": "2026-12-10T16:45:00.000Z",
-   "retrieved_at": "2026-12-10T22:59:33.507Z",
-   "created_at": "2026-12-10T22:59:33.507Z",
+   "retrieved_at": "2026-12-11T08:09:30.154Z",
+   "created_at": "2026-12-11T08:09:30.154Z",
    "evidence": {
     "kind": "page",
     "chars": 3248,
@@ -294,8 +294,8 @@
    "url": "https://www.fao.org/newsroom/detail/fao-report-identifies-key-global-trends-shaping-the-future-of-food-safety/en",
    "also": [],
    "published_at": "2026-12-10T12:00:00.000Z",
-   "retrieved_at": "2026-12-10T22:59:33.507Z",
-   "created_at": "2026-12-10T22:59:33.507Z",
+   "retrieved_at": "2026-12-11T08:09:30.154Z",
+   "created_at": "2026-12-11T08:09:30.154Z",
    "evidence": {
     "kind": "page",
     "chars": 8954,
