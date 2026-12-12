@@ -12100,7 +12100,7 @@
    "revision": 1,
    "evidence_hash": "10126341eb27b808",
    "first_seen_at": "2026-12-09T21:15:47.106Z",
-   "last_seen_at": "2026-12-11T08:09:30.154Z",
+   "last_seen_at": "2026-12-12T08:21:41.404Z",
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
    "article": {
     "id": "n-ff948c083b1f",
@@ -12118,8 +12118,8 @@
     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
     "also": [],
     "published_at": "2026-12-09T17:30:00.000Z",
-    "retrieved_at": "2026-12-11T08:09:30.154Z",
-    "created_at": "2026-12-11T08:09:30.154Z",
+    "retrieved_at": "2026-12-12T08:21:41.404Z",
+    "created_at": "2026-12-12T08:21:41.404Z",
     "evidence": {
      "kind": "page",
      "chars": 14000,
@@ -12177,7 +12177,7 @@
    "revision": 1,
    "evidence_hash": "d329831b7c1eacec",
    "first_seen_at": "2026-12-09T21:15:47.106Z",
-   "last_seen_at": "2026-12-09T21:15:47.106Z",
+   "last_seen_at": "2026-12-12T08:21:41.404Z",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "article": {
     "id": "n-4c0ee1ae8954",
@@ -12195,8 +12195,8 @@
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "also": [],
     "published_at": "2026-12-09T19:00:00.000Z",
-    "retrieved_at": "2026-12-09T21:15:47.106Z",
-    "created_at": "2026-12-09T21:15:47.106Z",
+    "retrieved_at": "2026-12-12T08:21:41.404Z",
+    "created_at": "2026-12-12T08:21:41.404Z",
     "evidence": {
      "kind": "page",
      "chars": 1174,
@@ -12206,12 +12206,12 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 2.5,
+     "score": 2,
      "why": {
       "source": 1,
       "categories": [],
       "core": true,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
@@ -12319,7 +12319,7 @@
    "revision": 1,
    "evidence_hash": "b597d5d6c34945c0",
    "first_seen_at": "2026-12-10T22:59:33.507Z",
-   "last_seen_at": "2026-12-11T08:09:30.154Z",
+   "last_seen_at": "2026-12-12T08:21:41.404Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
    "article": {
     "id": "n-c9fcc7f7e159",
@@ -12337,8 +12337,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
     "also": [],
     "published_at": "2026-12-10T07:00:00.000Z",
-    "retrieved_at": "2026-12-11T08:09:30.154Z",
-    "created_at": "2026-12-11T08:09:30.154Z",
+    "retrieved_at": "2026-12-12T08:21:41.404Z",
+    "created_at": "2026-12-12T08:21:41.404Z",
     "evidence": {
      "kind": "page",
      "chars": 10563,
@@ -12473,7 +12473,7 @@
    "revision": 1,
    "evidence_hash": "f5ef9a2098347607",
    "first_seen_at": "2026-12-10T22:59:33.507Z",
-   "last_seen_at": "2026-12-11T08:09:30.154Z",
+   "last_seen_at": "2026-12-12T08:21:41.404Z",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
    "article": {
     "id": "n-7728be16f93f",
@@ -12491,8 +12491,8 @@
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
     "also": [],
     "published_at": "2026-12-10T16:45:00.000Z",
-    "retrieved_at": "2026-12-11T08:09:30.154Z",
-    "created_at": "2026-12-11T08:09:30.154Z",
+    "retrieved_at": "2026-12-12T08:21:41.404Z",
+    "created_at": "2026-12-12T08:21:41.404Z",
     "evidence": {
      "kind": "page",
      "chars": 3248,
@@ -12502,14 +12502,14 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 2.5,
+     "score": 2,
      "why": {
       "source": 1,
       "categories": [
        "zinsen"
       ],
       "core": false,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
@@ -12623,7 +12623,7 @@
    "revision": 1,
    "evidence_hash": "588144fb92625c62",
    "first_seen_at": "2026-12-11T08:09:30.154Z",
-   "last_seen_at": "2026-12-11T08:09:30.154Z",
+   "last_seen_at": "2026-12-12T08:21:41.404Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html",
    "article": {
     "id": "n-0866cc406c85",
@@ -12641,8 +12641,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html",
     "also": [],
     "published_at": "2026-12-11T07:00:00.000Z",
-    "retrieved_at": "2026-12-11T08:09:30.154Z",
-    "created_at": "2026-12-11T08:09:30.154Z",
+    "retrieved_at": "2026-12-12T08:21:41.404Z",
+    "created_at": "2026-12-12T08:21:41.404Z",
     "evidence": {
      "kind": "page",
      "chars": 3526,
@@ -12652,7 +12652,7 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 3.5,
+     "score": 3,
      "why": {
       "source": 1,
       "categories": [
@@ -12660,7 +12660,7 @@
        "energie"
       ],
       "core": false,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
