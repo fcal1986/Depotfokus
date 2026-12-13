@@ -137,7 +137,8 @@
   "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_432_53211.html": "e76be54f3f006",
   "federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": "e7728be16f93f",
   "fao.org/newsroom/detail/fao-report-identifies-key-global-trends-shaping-the-future-of-food-safety/en": "eb525ba8de5c6",
-  "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html": "e0866cc406c85"
+  "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html": "e0866cc406c85",
+  "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_433_61211.html": "e2ebb5e5b458d"
  },
  "events": {
   "ebd4c87ff6729": {
@@ -12623,7 +12624,7 @@
    "revision": 1,
    "evidence_hash": "588144fb92625c62",
    "first_seen_at": "2026-12-11T08:09:30.154Z",
-   "last_seen_at": "2026-12-12T08:21:41.404Z",
+   "last_seen_at": "2026-12-13T21:51:57.063Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html",
    "article": {
     "id": "n-0866cc406c85",
@@ -12641,8 +12642,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html",
     "also": [],
     "published_at": "2026-12-11T07:00:00.000Z",
-    "retrieved_at": "2026-12-12T08:21:41.404Z",
-    "created_at": "2026-12-12T08:21:41.404Z",
+    "retrieved_at": "2026-12-13T21:51:57.063Z",
+    "created_at": "2026-12-13T21:51:57.063Z",
     "evidence": {
      "kind": "page",
      "chars": 3526,
@@ -12679,6 +12680,81 @@
     "categories": [
      "lebensmittel",
      "energie"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-11",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "e2ebb5e5b458d": {
+   "revision": 1,
+   "evidence_hash": "293eabea802de7b7",
+   "first_seen_at": "2026-12-13T21:51:57.063Z",
+   "last_seen_at": "2026-12-13T21:51:57.063Z",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_433_61211.html",
+   "article": {
+    "id": "n-2ebb5e5b458d",
+    "event_id": "e2ebb5e5b458d",
+    "revision": 1,
+    "source": {
+     "id": "destatis",
+     "name": "Statistisches Bundesamt",
+     "short": "Destatis",
+     "region": "Deutschland",
+     "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+     "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+    },
+    "original_title": "Erzeugerpreise landwirtschaftlicher Produkte im Oktober 2026: -0,5 % gegenüber Oktober 2025",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_433_61211.html",
+    "also": [],
+    "published_at": "2026-12-11T07:00:00.000Z",
+    "retrieved_at": "2026-12-13T21:51:57.063Z",
+    "created_at": "2026-12-13T21:51:57.063Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 4435,
+     "truncated": false,
+     "hash": "293eabea802de7b7"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 2,
+     "why": {
+      "source": 1,
+      "categories": [
+       "lebensmittel"
+      ],
+      "core": false,
+      "fresh": false,
+      "sensational": false
+     }
+    },
+    "title": "Erzeugerpreise landwirtschaftlicher Produkte im Oktober 2026: -0,5 % gegenüber Oktober 2025",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "WIESBADEN – Die Erzeugerpreise landwirtschaftlicher Produkte waren im Oktober 2026 um 0,5 % niedriger als im Oktober 2025."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "lebensmittel"
     ],
     "regions": [],
     "sectors": [],
