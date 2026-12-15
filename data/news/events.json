@@ -138,7 +138,9 @@
   "federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": "e7728be16f93f",
   "fao.org/newsroom/detail/fao-report-identifies-key-global-trends-shaping-the-future-of-food-safety/en": "eb525ba8de5c6",
   "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_436_32214.html": "e0866cc406c85",
-  "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_433_61211.html": "e2ebb5e5b458d"
+  "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_433_61211.html": "e2ebb5e5b458d",
+  "ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html": "e7682ec9bd0eb",
+  "bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122": "e749f6f9ff4d5"
  },
  "events": {
   "ebd4c87ff6729": {
@@ -12769,6 +12771,151 @@
     "length_ok": false,
     "status": "kurzmeldung",
     "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "e7682ec9bd0eb": {
+   "revision": 1,
+   "evidence_hash": "bc3a26d01651f57d",
+   "first_seen_at": "2026-12-15T07:01:19.626Z",
+   "last_seen_at": "2026-12-15T07:01:19.626Z",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "article": {
+    "id": "n-7682ec9bd0eb",
+    "event_id": "e7682ec9bd0eb",
+    "revision": 1,
+    "source": {
+     "id": "ecb",
+     "name": "Europäische Zentralbank",
+     "short": "EZB",
+     "region": "Euroraum",
+     "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+     "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+    },
+    "original_title": "ECB selects design for new euro banknotes",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+    "also": [],
+    "published_at": "2026-12-14T16:40:00.000Z",
+    "retrieved_at": "2026-12-15T07:01:19.626Z",
+    "created_at": "2026-12-15T07:01:19.626Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 3009,
+     "truncated": false,
+     "hash": "bc3a26d01651f57d"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 2.5,
+     "why": {
+      "source": 1,
+      "categories": [
+       "zinsen"
+      ],
+      "core": false,
+      "fresh": true,
+      "sensational": false
+     }
+    },
+    "title": "ECB selects design for new euro banknotes",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "The European Central Bank (ECB) today announced that design proposal H , based on the theme “Rivers and birds: resilience in diversity”, has been selected for the next series of euro banknotes."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "zinsen"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-14",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "e749f6f9ff4d5": {
+   "revision": 1,
+   "evidence_hash": null,
+   "first_seen_at": "2026-12-15T07:01:19.626Z",
+   "last_seen_at": "2026-12-15T07:01:19.626Z",
+   "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+   "article": {
+    "id": "n-749f6f9ff4d5",
+    "event_id": "e749f6f9ff4d5",
+    "revision": 1,
+    "source": {
+     "id": "bundesbank",
+     "name": "Deutsche Bundesbank",
+     "short": "Bundesbank",
+     "region": "Deutschland",
+     "license": "Nachdruck mit Quellenangabe gestattet",
+     "license_url": "https://www.bundesbank.de/de/service/impressum"
+    },
+    "original_title": "EZB wählt Design der neuen Euro-Banknoten aus",
+    "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122",
+    "also": [],
+    "published_at": "2026-12-14T16:40:00.000Z",
+    "retrieved_at": "2026-12-15T07:01:19.626Z",
+    "created_at": "2026-12-15T07:01:19.626Z",
+    "evidence": {
+     "kind": "feed",
+     "chars": 197,
+     "truncated": false,
+     "hash": null
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 2.4,
+     "why": {
+      "source": 0.9,
+      "categories": [
+       "zinsen"
+      ],
+      "core": false,
+      "fresh": true,
+      "sensational": false
+     }
+    },
+    "title": "EZB wählt Design der neuen Euro-Banknoten aus",
+    "kurzfassung": null,
+    "facts": [],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "zinsen"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-14",
+    "words": 0,
+    "length_ok": false,
+    "status": "zurückgehalten",
+    "held_reason": "Quellseite nicht lesbar; ein Feed-Titel allein trägt keine Meldung."
    },
    "history": []
   }
