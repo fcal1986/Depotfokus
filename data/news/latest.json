@@ -1,9 +1,76 @@
 {
- "date": "2026-12-16",
- "generated_at": "2026-12-16T07:44:41.976Z",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T13:21:12.912Z",
  "result": "items",
  "note": null,
  "items": [
+  {
+   "id": "n-abeeeefaeda2",
+   "event_id": "eabeeeefaeda2",
+   "revision": 1,
+   "source": {
+    "id": "ecb",
+    "name": "Europäische Zentralbank",
+    "short": "EZB",
+    "region": "Euroraum",
+    "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+    "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+   },
+   "original_title": "Monetary policy decisions",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "also": [],
+   "published_at": "2026-12-17T13:15:00.000Z",
+   "retrieved_at": "2026-12-17T13:21:12.912Z",
+   "created_at": "2026-12-17T13:21:12.912Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 4158,
+    "truncated": false,
+    "hash": "c74d314a2432003f"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 3.5,
+    "why": {
+     "source": 1,
+     "categories": [
+      "zinsen"
+     ],
+     "core": true,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Monetary policy decisions",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "The Governing Council today decided to raise the three key ECB interest rates by 25 basis points."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "zinsen"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-17",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
   {
    "id": "n-7be0201fba34",
    "event_id": "e7be0201fba34",
@@ -20,8 +87,8 @@
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
    "also": [],
    "published_at": "2026-12-15T07:00:00.000Z",
-   "retrieved_at": "2026-12-16T07:44:41.976Z",
-   "created_at": "2026-12-16T07:44:41.976Z",
+   "retrieved_at": "2026-12-17T13:21:12.912Z",
+   "created_at": "2026-12-17T13:21:12.912Z",
    "evidence": {
     "kind": "page",
     "chars": 5191,
@@ -74,8 +141,8 @@
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-3520b258d557",
-   "event_id": "e3520b258d557",
+   "id": "n-db6b5a79de72",
+   "event_id": "edb6b5a79de72",
    "revision": 1,
    "source": {
     "id": "eurostat",
@@ -85,17 +152,17 @@
     "license": "Weiterverwendung mit Quellenangabe (Eurostat Copyright Notice)",
     "license_url": "https://ec.europa.eu/eurostat/about-us/policies/copyright"
    },
-   "original_title": "Industrial production up by 0.2% in the euro area and stable in the EU",
-   "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap",
+   "original_title": "Annual increase in labour costs at 3.5% in euro area",
+   "url": "https://ec.europa.eu/eurostat/product?code=3-17122026-bp",
    "also": [],
-   "published_at": "2026-12-15T10:00:00.000Z",
-   "retrieved_at": "2026-12-16T07:44:41.976Z",
-   "created_at": "2026-12-16T07:44:41.976Z",
+   "published_at": "2026-12-17T10:00:00.000Z",
+   "retrieved_at": "2026-12-17T13:21:12.912Z",
+   "created_at": "2026-12-17T13:21:12.912Z",
    "evidence": {
     "kind": "page",
-    "chars": 11730,
-    "truncated": false,
-    "hash": "44521ff6dcf3f61b"
+    "chars": 14000,
+    "truncated": true,
+    "hash": "3ea6f9aaea9d2405"
    },
    "pipeline_version": "1.0.0",
    "model": null,
@@ -104,14 +171,14 @@
     "why": {
      "source": 1,
      "categories": [
-      "industrie"
+      "preise"
      ],
      "core": false,
      "fresh": true,
      "sensational": false
     }
    },
-   "title": "Industrial production up by 0.2% in the euro area and stable in the EU",
+   "title": "Annual increase in labour costs at 3.5% in euro area",
    "kurzfassung": null,
    "facts": [
     {
@@ -124,7 +191,7 @@
    "finanzwirkung": null,
    "naechstes": null,
    "categories": [
-    "industrie"
+    "preise"
    ],
    "regions": [],
    "sectors": [],
@@ -134,56 +201,56 @@
    },
    "glossary": [],
    "scenario_link": null,
-   "event_date": "2026-12-15",
+   "event_date": "2026-12-17",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-aeb3595e334f",
-   "event_id": "eaeb3595e334f",
+   "id": "n-6e0c778f99b8",
+   "event_id": "e6e0c778f99b8",
    "revision": 1,
    "source": {
-    "id": "destatis",
-    "name": "Statistisches Bundesamt",
-    "short": "Destatis",
-    "region": "Deutschland",
-    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
-    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+    "id": "eurostat",
+    "name": "Eurostat",
+    "short": "Eurostat",
+    "region": "EU/Euroraum",
+    "license": "Weiterverwendung mit Quellenangabe (Eurostat Copyright Notice)",
+    "license_url": "https://ec.europa.eu/eurostat/about-us/policies/copyright"
    },
-   "original_title": "Umsatz im Dienstleistungsbereich im September 2026 um 0,9% höher als im Vormonat",
-   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_420_474.html",
+   "original_title": "Annual inflation down to 3.7% in the euro area",
+   "url": "https://ec.europa.eu/eurostat/product?code=2-17122026-ap",
    "also": [],
-   "published_at": "2026-12-15T07:00:00.000Z",
-   "retrieved_at": "2026-12-16T07:44:41.976Z",
-   "created_at": "2026-12-16T07:44:41.976Z",
+   "published_at": "2026-12-17T10:00:00.000Z",
+   "retrieved_at": "2026-12-17T13:21:12.912Z",
+   "created_at": "2026-12-17T13:21:12.912Z",
    "evidence": {
     "kind": "page",
-    "chars": 4373,
+    "chars": 7020,
     "truncated": false,
-    "hash": "d61b1630e4609dc0"
+    "hash": "f69567ad04453477"
    },
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 2,
+    "score": 2.5,
     "why": {
      "source": 1,
      "categories": [
-      "lebensmittel"
+      "preise"
      ],
      "core": false,
-     "fresh": false,
+     "fresh": true,
      "sensational": false
     }
    },
-   "title": "Umsatz im Dienstleistungsbereich im September 2026 um 0,9% höher als im Vormonat",
+   "title": "Annual inflation down to 3.7% in the euro area",
    "kurzfassung": null,
    "facts": [
     {
      "text": null,
-     "quote": "Verglichen mit dem Vorjahresmonat September 2025 verzeichnete der Umsatz einen Anstieg von real 3,8 % und nominal 7,4 %."
+     "quote": "Printing can have negative environmental impacts due to paper waste."
     }
    ],
    "numbers": [],
@@ -191,7 +258,7 @@
    "finanzwirkung": null,
    "naechstes": null,
    "categories": [
-    "lebensmittel"
+    "preise"
    ],
    "regions": [],
    "sectors": [],
@@ -201,7 +268,7 @@
    },
    "glossary": [],
    "scenario_link": null,
-   "event_date": "2026-12-15",
+   "event_date": "2026-12-17",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",
@@ -223,8 +290,8 @@
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
    "also": [],
    "published_at": "2026-12-14T16:40:00.000Z",
-   "retrieved_at": "2026-12-16T07:44:41.976Z",
-   "created_at": "2026-12-16T07:44:41.976Z",
+   "retrieved_at": "2026-12-17T13:21:12.912Z",
+   "created_at": "2026-12-17T13:21:12.912Z",
    "evidence": {
     "kind": "page",
     "chars": 3009,
