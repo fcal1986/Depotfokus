@@ -151,7 +151,10 @@
   "bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294": "e7414a593831a",
   "bundesbank.de/de/presse/pressemitteilungen/ezb/geldpolitische-beschluesse-vom-17-dezember-2026-1019416": "efa3de5f28f43",
   "ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html": "e0d75f884c2c5",
-  "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_448_61311.html": "ea1bbcebdf267"
+  "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_448_61311.html": "ea1bbcebdf267",
+  "bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468": "e0d75f884c2c5",
+  "ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html": "e4d9d849d4b62",
+  "bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026": "e3cbc441ab394"
  },
  "events": {
   "ebd4c87ff6729": {
@@ -13161,7 +13164,7 @@
    "revision": 1,
    "evidence_hash": "c74d314a2432003f",
    "first_seen_at": "2026-12-17T13:21:12.912Z",
-   "last_seen_at": "2026-12-18T12:57:04.464Z",
+   "last_seen_at": "2026-12-19T12:26:08.948Z",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
    "article": {
     "id": "n-abeeeefaeda2",
@@ -13179,8 +13182,8 @@
     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
     "also": [],
     "published_at": "2026-12-17T13:15:00.000Z",
-    "retrieved_at": "2026-12-18T12:57:04.464Z",
-    "created_at": "2026-12-18T12:57:04.464Z",
+    "retrieved_at": "2026-12-19T12:26:08.948Z",
+    "created_at": "2026-12-19T12:26:08.948Z",
     "evidence": {
      "kind": "page",
      "chars": 4158,
@@ -13190,14 +13193,14 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 3.5,
+     "score": 3,
      "why": {
       "source": 1,
       "categories": [
        "zinsen"
       ],
       "core": true,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
@@ -13386,7 +13389,7 @@
    "revision": 1,
    "evidence_hash": "8664a8a41620bafc",
    "first_seen_at": "2026-12-18T12:57:04.464Z",
-   "last_seen_at": "2026-12-18T12:57:04.464Z",
+   "last_seen_at": "2026-12-19T12:26:08.948Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_449_47414.html",
    "article": {
     "id": "n-7f392d85cce2",
@@ -13404,8 +13407,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_449_47414.html",
     "also": [],
     "published_at": "2026-12-18T07:00:00.000Z",
-    "retrieved_at": "2026-12-18T12:57:04.464Z",
-    "created_at": "2026-12-18T12:57:04.464Z",
+    "retrieved_at": "2026-12-19T12:26:08.948Z",
+    "created_at": "2026-12-19T12:26:08.948Z",
     "evidence": {
      "kind": "page",
      "chars": 4568,
@@ -13415,7 +13418,7 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 3.5,
+     "score": 3,
      "why": {
       "source": 1,
       "categories": [
@@ -13423,7 +13426,7 @@
        "energie"
       ],
       "core": false,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
@@ -13463,7 +13466,7 @@
    "revision": 1,
    "evidence_hash": "8e2d1a9d9808e2d8",
    "first_seen_at": "2026-12-18T12:57:04.464Z",
-   "last_seen_at": "2026-12-18T12:57:04.464Z",
+   "last_seen_at": "2026-12-19T12:26:08.948Z",
    "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
    "article": {
     "id": "n-7414a593831a",
@@ -13481,8 +13484,8 @@
     "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
     "also": [],
     "published_at": "2026-12-18T10:00:00.000Z",
-    "retrieved_at": "2026-12-18T12:57:04.464Z",
-    "created_at": "2026-12-18T12:57:04.464Z",
+    "retrieved_at": "2026-12-19T12:26:08.948Z",
+    "created_at": "2026-12-19T12:26:08.948Z",
     "evidence": {
      "kind": "page",
      "chars": 3773,
@@ -13492,7 +13495,7 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 3.4,
+     "score": 2.9,
      "why": {
       "source": 0.9,
       "categories": [
@@ -13502,7 +13505,7 @@
        "industrie"
       ],
       "core": false,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
@@ -13615,63 +13618,70 @@
    "history": []
   },
   "e0d75f884c2c5": {
-   "revision": 1,
-   "evidence_hash": "56dddb1adc0d33cc",
+   "revision": 2,
+   "evidence_hash": null,
    "first_seen_at": "2026-12-18T12:57:04.464Z",
-   "last_seen_at": "2026-12-18T12:57:04.464Z",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "last_seen_at": "2026-12-19T12:26:08.948Z",
+   "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468",
    "article": {
     "id": "n-0d75f884c2c5",
     "event_id": "e0d75f884c2c5",
-    "revision": 1,
+    "revision": 2,
     "source": {
-     "id": "ecb",
-     "name": "Europäische Zentralbank",
-     "short": "EZB",
-     "region": "Euroraum",
-     "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
-     "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+     "id": "bundesbank",
+     "name": "Deutsche Bundesbank",
+     "short": "Bundesbank",
+     "region": "Deutschland",
+     "license": "Nachdruck mit Quellenangabe gestattet",
+     "license_url": "https://www.bundesbank.de/de/service/impressum"
     },
-    "original_title": "ECB wage tracker at 2.7% in 2027",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-    "also": [],
+    "original_title": "Wage Tracker der EZB bei 2,7 % im Jahr 2027",
+    "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468",
+    "also": [
+     {
+      "source_id": "ecb",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "title": "ECB wage tracker at 2.7% in 2027"
+     }
+    ],
     "published_at": "2026-12-18T09:00:00.000Z",
-    "retrieved_at": "2026-12-18T12:57:04.464Z",
+    "retrieved_at": "2026-12-19T12:26:08.948Z",
     "created_at": "2026-12-18T12:57:04.464Z",
     "evidence": {
-     "kind": "page",
-     "chars": 12133,
+     "kind": "feed",
+     "chars": 317,
      "truncated": false,
-     "hash": "56dddb1adc0d33cc"
+     "hash": null
     },
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 2.5,
+     "score": 2.9,
      "why": {
-      "source": 1,
+      "source": 0.9,
       "categories": [
-       "preise"
+       "energie",
+       "preise",
+       "zinsen"
       ],
       "core": false,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
-    "title": "ECB wage tracker at 2.7% in 2027",
+    "revised_at": "2026-12-19T12:26:08.948Z",
+    "revision_note": "Die Quelle wurde seit der letzten Fassung geändert; Text und Belege neu geprüft.",
+    "title": "Wage Tracker der EZB bei 2,7 % im Jahr 2027",
     "kurzfassung": null,
-    "facts": [
-     {
-      "text": null,
-      "quote": "The European Central Bank (ECB) headline wage tracker, which covers active collective bargaining agreements with one-off payments smoothed over 12 months, indicates negotiated wage growth of 2.7% in 2027 (based on a coverage of 30.6% of employees in participating countries)."
-     }
-    ],
+    "facts": [],
     "numbers": [],
     "alltag": null,
     "finanzwirkung": null,
     "naechstes": null,
     "categories": [
-     "preise"
+     "energie",
+     "preise",
+     "zinsen"
     ],
     "regions": [],
     "sectors": [],
@@ -13684,10 +13694,16 @@
     "event_date": "2026-12-18",
     "words": 0,
     "length_ok": false,
-    "status": "kurzmeldung",
-    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+    "status": "zurückgehalten",
+    "held_reason": "Quellseite nicht lesbar; ein Feed-Titel allein trägt keine Meldung."
    },
-   "history": []
+   "history": [
+    {
+     "revision": 1,
+     "at": "2026-12-18T12:57:04.464Z",
+     "hash": "56dddb1adc0d33cc"
+    }
+   ]
   },
   "ea1bbcebdf267": {
    "revision": 1,
@@ -13747,6 +13763,156 @@
     "naechstes": null,
     "categories": [
      "energie"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-18",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "e4d9d849d4b62": {
+   "revision": 1,
+   "evidence_hash": "7d8d59c5008746a3",
+   "first_seen_at": "2026-12-19T12:26:08.948Z",
+   "last_seen_at": "2026-12-19T12:26:08.948Z",
+   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "article": {
+    "id": "n-4d9d849d4b62",
+    "event_id": "e4d9d849d4b62",
+    "revision": 1,
+    "source": {
+     "id": "ecb",
+     "name": "Europäische Zentralbank",
+     "short": "EZB",
+     "region": "Euroraum",
+     "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+     "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+    },
+    "original_title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+    "also": [],
+    "published_at": "2026-12-18T14:00:00.000Z",
+    "retrieved_at": "2026-12-19T12:26:08.948Z",
+    "created_at": "2026-12-19T12:26:08.948Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 9526,
+     "truncated": false,
+     "hash": "7d8d59c5008746a3"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 2.5,
+     "why": {
+      "source": 1,
+      "categories": [
+       "zinsen"
+      ],
+      "core": false,
+      "fresh": true,
+      "sensational": false
+     }
+    },
+    "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "On 2 December 2026 the ECB published a report on the digital euro project outlining the significant progress made on preparations for a potential digital euro, including building the technical foundations and laying the groundwork for the pilot due to start in the second half of 2027."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "zinsen"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-18",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "e3cbc441ab394": {
+   "revision": 1,
+   "evidence_hash": "96bce877bfec28a0",
+   "first_seen_at": "2026-12-19T12:26:08.948Z",
+   "last_seen_at": "2026-12-19T12:26:08.948Z",
+   "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "article": {
+    "id": "n-3cbc441ab394",
+    "event_id": "e3cbc441ab394",
+    "revision": 1,
+    "source": {
+     "id": "bea",
+     "name": "U.S. Bureau of Economic Analysis",
+     "short": "BEA",
+     "region": "USA",
+     "license": "US-Bundesbehörde, gemeinfrei",
+     "license_url": "https://www.bea.gov/help/guidelines-for-citing-bea"
+    },
+    "original_title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+    "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+    "also": [],
+    "published_at": "2026-12-18T13:30:00.000Z",
+    "retrieved_at": "2026-12-19T12:26:08.948Z",
+    "created_at": "2026-12-19T12:26:08.948Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 6144,
+     "truncated": false,
+     "hash": "96bce877bfec28a0"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 2.4,
+     "why": {
+      "source": 0.9,
+      "categories": [
+       "industrie"
+      ],
+      "core": false,
+      "fresh": true,
+      "sensational": false
+     }
+    },
+    "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "current-account deficit resulting from international economic transactions widened by $101.4 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by the U.S."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "industrie"
     ],
     "regions": [],
     "sectors": [],

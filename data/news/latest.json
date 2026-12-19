@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "generated_at": "2026-12-18T12:57:04.464Z",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T12:26:08.948Z",
  "result": "items",
  "note": null,
  "items": [
@@ -20,8 +20,8 @@
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_449_47414.html",
    "also": [],
    "published_at": "2026-12-18T07:00:00.000Z",
-   "retrieved_at": "2026-12-18T12:57:04.464Z",
-   "created_at": "2026-12-18T12:57:04.464Z",
+   "retrieved_at": "2026-12-19T12:26:08.948Z",
+   "created_at": "2026-12-19T12:26:08.948Z",
    "evidence": {
     "kind": "page",
     "chars": 4568,
@@ -31,7 +31,7 @@
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 3.5,
+    "score": 3,
     "why": {
      "source": 1,
      "categories": [
@@ -39,7 +39,7 @@
       "energie"
      ],
      "core": false,
-     "fresh": true,
+     "fresh": false,
      "sensational": false
     }
    },
@@ -89,8 +89,8 @@
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
    "also": [],
    "published_at": "2026-12-17T13:15:00.000Z",
-   "retrieved_at": "2026-12-18T12:57:04.464Z",
-   "created_at": "2026-12-18T12:57:04.464Z",
+   "retrieved_at": "2026-12-19T12:26:08.948Z",
+   "created_at": "2026-12-19T12:26:08.948Z",
    "evidence": {
     "kind": "page",
     "chars": 4158,
@@ -100,14 +100,14 @@
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 3.5,
+    "score": 3,
     "why": {
      "source": 1,
      "categories": [
       "zinsen"
      ],
      "core": true,
-     "fresh": true,
+     "fresh": false,
      "sensational": false
     }
    },
@@ -156,8 +156,8 @@
    "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
    "also": [],
    "published_at": "2026-12-18T10:00:00.000Z",
-   "retrieved_at": "2026-12-18T12:57:04.464Z",
-   "created_at": "2026-12-18T12:57:04.464Z",
+   "retrieved_at": "2026-12-19T12:26:08.948Z",
+   "created_at": "2026-12-19T12:26:08.948Z",
    "evidence": {
     "kind": "page",
     "chars": 3773,
@@ -167,7 +167,7 @@
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 3.4,
+    "score": 2.9,
     "why": {
      "source": 0.9,
      "categories": [
@@ -177,7 +177,7 @@
       "industrie"
      ],
      "core": false,
-     "fresh": true,
+     "fresh": false,
      "sensational": false
     }
    },
@@ -214,8 +214,8 @@
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-0d75f884c2c5",
-   "event_id": "e0d75f884c2c5",
+   "id": "n-4d9d849d4b62",
+   "event_id": "e4d9d849d4b62",
    "revision": 1,
    "source": {
     "id": "ecb",
@@ -225,17 +225,17 @@
     "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
     "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
    },
-   "original_title": "ECB wage tracker at 2.7% in 2027",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "original_title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
    "also": [],
-   "published_at": "2026-12-18T09:00:00.000Z",
-   "retrieved_at": "2026-12-18T12:57:04.464Z",
-   "created_at": "2026-12-18T12:57:04.464Z",
+   "published_at": "2026-12-18T14:00:00.000Z",
+   "retrieved_at": "2026-12-19T12:26:08.948Z",
+   "created_at": "2026-12-19T12:26:08.948Z",
    "evidence": {
     "kind": "page",
-    "chars": 12133,
+    "chars": 9526,
     "truncated": false,
-    "hash": "56dddb1adc0d33cc"
+    "hash": "7d8d59c5008746a3"
    },
    "pipeline_version": "1.0.0",
    "model": null,
@@ -244,19 +244,19 @@
     "why": {
      "source": 1,
      "categories": [
-      "preise"
+      "zinsen"
      ],
      "core": false,
      "fresh": true,
      "sensational": false
     }
    },
-   "title": "ECB wage tracker at 2.7% in 2027",
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "kurzfassung": null,
    "facts": [
     {
      "text": null,
-     "quote": "The European Central Bank (ECB) headline wage tracker, which covers active collective bargaining agreements with one-off payments smoothed over 12 months, indicates negotiated wage growth of 2.7% in 2027 (based on a coverage of 30.6% of employees in participating countries)."
+     "quote": "On 2 December 2026 the ECB published a report on the digital euro project outlining the significant progress made on preparations for a potential digital euro, including building the technical foundations and laying the groundwork for the pilot due to start in the second half of 2027."
     }
    ],
    "numbers": [],
@@ -264,7 +264,7 @@
    "finanzwirkung": null,
    "naechstes": null,
    "categories": [
-    "preise"
+    "zinsen"
    ],
    "regions": [],
    "sectors": [],
@@ -281,49 +281,49 @@
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-a1bbcebdf267",
-   "event_id": "ea1bbcebdf267",
+   "id": "n-3cbc441ab394",
+   "event_id": "e3cbc441ab394",
    "revision": 1,
    "source": {
-    "id": "destatis",
-    "name": "Statistisches Bundesamt",
-    "short": "Destatis",
-    "region": "Deutschland",
-    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
-    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+    "id": "bea",
+    "name": "U.S. Bureau of Economic Analysis",
+    "short": "BEA",
+    "region": "USA",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.bea.gov/help/guidelines-for-citing-bea"
    },
-   "original_title": "Erzeugerpreise für Dienstleistungen im 3. Quartal 2026: +3,9 % zum Vorjahresquartal",
-   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_448_61311.html",
+   "original_title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+   "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
    "also": [],
-   "published_at": "2026-12-18T07:00:00.000Z",
-   "retrieved_at": "2026-12-18T12:57:04.464Z",
-   "created_at": "2026-12-18T12:57:04.464Z",
+   "published_at": "2026-12-18T13:30:00.000Z",
+   "retrieved_at": "2026-12-19T12:26:08.948Z",
+   "created_at": "2026-12-19T12:26:08.948Z",
    "evidence": {
     "kind": "page",
-    "chars": 6426,
+    "chars": 6144,
     "truncated": false,
-    "hash": "77ff56dae8537337"
+    "hash": "96bce877bfec28a0"
    },
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 2.5,
+    "score": 2.4,
     "why": {
-     "source": 1,
+     "source": 0.9,
      "categories": [
-      "energie"
+      "industrie"
      ],
      "core": false,
      "fresh": true,
      "sensational": false
     }
    },
-   "title": "Erzeugerpreise für Dienstleistungen im 3. Quartal 2026: +3,9 % zum Vorjahresquartal",
+   "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
    "kurzfassung": null,
    "facts": [
     {
      "text": null,
-     "quote": "WIESBADEN – Die Erzeugerpreise für Dienstleistungen in Deutschland lagen im 3."
+     "quote": "current-account deficit resulting from international economic transactions widened by $101.4 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by the U.S."
     }
    ],
    "numbers": [],
@@ -331,7 +331,7 @@
    "finanzwirkung": null,
    "naechstes": null,
    "categories": [
-    "energie"
+    "industrie"
    ],
    "regions": [],
    "sectors": [],
