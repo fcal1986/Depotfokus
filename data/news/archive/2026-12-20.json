@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T12:32:13.588Z",
+ "result": "items",
+ "items": [
+  {
+   "id": "n-7f392d85cce2",
+   "event_id": "e7f392d85cce2",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Gastgewerbeumsatz im Oktober 2026 real 0,8 % niedriger als im Vormonat",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_449_47414.html",
+   "also": [],
+   "published_at": "2026-12-18T07:00:00.000Z",
+   "retrieved_at": "2026-12-20T12:32:13.588Z",
+   "created_at": "2026-12-20T12:32:13.588Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 4568,
+    "truncated": false,
+    "hash": "8664a8a41620bafc"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 3,
+    "why": {
+     "source": 1,
+     "categories": [
+      "lebensmittel",
+      "energie"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Gastgewerbeumsatz im Oktober 2026 real 0,8 % niedriger als im Vormonat",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "WIESBADEN – Das Gastgewerbe in Deutschland hat im Oktober 2026 nach vorläufigen Ergebnissen des Statistischen Bundesamtes (Destatis) kalender- und saisonbereinigt sowohl real (preisbereinigt) als auch nominal (nicht preisbereinigt) 0,8 % weniger umgesetzt als im September 2026."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "lebensmittel",
+    "energie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-18",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-abeeeefaeda2",
+   "event_id": "eabeeeefaeda2",
+   "revision": 1,
+   "source": {
+    "id": "ecb",
+    "name": "Europäische Zentralbank",
+    "short": "EZB",
+    "region": "Euroraum",
+    "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+    "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+   },
+   "original_title": "Monetary policy decisions",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "also": [],
+   "published_at": "2026-12-17T13:15:00.000Z",
+   "retrieved_at": "2026-12-20T12:32:13.588Z",
+   "created_at": "2026-12-20T12:32:13.588Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 4158,
+    "truncated": false,
+    "hash": "c74d314a2432003f"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 3,
+    "why": {
+     "source": 1,
+     "categories": [
+      "zinsen"
+     ],
+     "core": true,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Monetary policy decisions",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "The Governing Council today decided to raise the three key ECB interest rates by 25 basis points."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "zinsen"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-17",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-7414a593831a",
+   "event_id": "e7414a593831a",
+   "revision": 1,
+   "source": {
+    "id": "bundesbank",
+    "name": "Deutsche Bundesbank",
+    "short": "Bundesbank",
+    "region": "Deutschland",
+    "license": "Nachdruck mit Quellenangabe gestattet",
+    "license_url": "https://www.bundesbank.de/de/service/impressum"
+   },
+   "original_title": "Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung | Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht",
+   "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
+   "also": [],
+   "published_at": "2026-12-18T10:00:00.000Z",
+   "retrieved_at": "2026-12-20T12:32:13.588Z",
+   "created_at": "2026-12-20T12:32:13.588Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 3773,
+    "truncated": false,
+    "hash": "8e2d1a9d9808e2d8"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.9,
+    "why": {
+     "source": 0.9,
+     "categories": [
+      "energie",
+      "preise",
+      "zinsen",
+      "industrie"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung | Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Die Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "energie",
+    "preise",
+    "zinsen",
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-18",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-4d9d849d4b62",
+   "event_id": "e4d9d849d4b62",
+   "revision": 1,
+   "source": {
+    "id": "ecb",
+    "name": "Europäische Zentralbank",
+    "short": "EZB",
+    "region": "Euroraum",
+    "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
+    "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+   },
+   "original_title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "also": [],
+   "published_at": "2026-12-18T14:00:00.000Z",
+   "retrieved_at": "2026-12-20T12:32:13.588Z",
+   "created_at": "2026-12-20T12:32:13.588Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 9526,
+    "truncated": false,
+    "hash": "7d8d59c5008746a3"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2,
+    "why": {
+     "source": 1,
+     "categories": [
+      "zinsen"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "On 2 December 2026 the ECB published a report on the digital euro project outlining the significant progress made on preparations for a potential digital euro, including building the technical foundations and laying the groundwork for the pilot due to start in the second half of 2027."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "zinsen"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-18",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-a1bbcebdf267",
+   "event_id": "ea1bbcebdf267",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Erzeugerpreise für Dienstleistungen im 3. Quartal 2026: +3,9 % zum Vorjahresquartal",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_448_61311.html",
+   "also": [],
+   "published_at": "2026-12-18T07:00:00.000Z",
+   "retrieved_at": "2026-12-20T12:32:13.588Z",
+   "created_at": "2026-12-20T12:32:13.588Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 6426,
+    "truncated": false,
+    "hash": "77ff56dae8537337"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2,
+    "why": {
+     "source": 1,
+     "categories": [
+      "energie"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Erzeugerpreise für Dienstleistungen im 3. Quartal 2026: +3,9 % zum Vorjahresquartal",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "WIESBADEN – Die Erzeugerpreise für Dienstleistungen in Deutschland lagen im 3."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "energie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-18",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  }
+ ],
+ "held": [
+  {
+   "event_id": "e0d75f884c2c5",
+   "title": "Wage Tracker der EZB bei 2,7 % im Jahr 2027",
+   "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468",
+   "why": "Quellseite nicht lesbar; ein Feed-Titel allein trägt keine Meldung."
+  }
+ ]
+}

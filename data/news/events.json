@@ -13164,7 +13164,7 @@
    "revision": 1,
    "evidence_hash": "c74d314a2432003f",
    "first_seen_at": "2026-12-17T13:21:12.912Z",
-   "last_seen_at": "2026-12-19T12:26:08.948Z",
+   "last_seen_at": "2026-12-20T12:32:13.588Z",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
    "article": {
     "id": "n-abeeeefaeda2",
@@ -13182,8 +13182,8 @@
     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
     "also": [],
     "published_at": "2026-12-17T13:15:00.000Z",
-    "retrieved_at": "2026-12-19T12:26:08.948Z",
-    "created_at": "2026-12-19T12:26:08.948Z",
+    "retrieved_at": "2026-12-20T12:32:13.588Z",
+    "created_at": "2026-12-20T12:32:13.588Z",
     "evidence": {
      "kind": "page",
      "chars": 4158,
@@ -13389,7 +13389,7 @@
    "revision": 1,
    "evidence_hash": "8664a8a41620bafc",
    "first_seen_at": "2026-12-18T12:57:04.464Z",
-   "last_seen_at": "2026-12-19T12:26:08.948Z",
+   "last_seen_at": "2026-12-20T12:32:13.588Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_449_47414.html",
    "article": {
     "id": "n-7f392d85cce2",
@@ -13407,8 +13407,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_449_47414.html",
     "also": [],
     "published_at": "2026-12-18T07:00:00.000Z",
-    "retrieved_at": "2026-12-19T12:26:08.948Z",
-    "created_at": "2026-12-19T12:26:08.948Z",
+    "retrieved_at": "2026-12-20T12:32:13.588Z",
+    "created_at": "2026-12-20T12:32:13.588Z",
     "evidence": {
      "kind": "page",
      "chars": 4568,
@@ -13466,7 +13466,7 @@
    "revision": 1,
    "evidence_hash": "8e2d1a9d9808e2d8",
    "first_seen_at": "2026-12-18T12:57:04.464Z",
-   "last_seen_at": "2026-12-19T12:26:08.948Z",
+   "last_seen_at": "2026-12-20T12:32:13.588Z",
    "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
    "article": {
     "id": "n-7414a593831a",
@@ -13484,8 +13484,8 @@
     "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294",
     "also": [],
     "published_at": "2026-12-18T10:00:00.000Z",
-    "retrieved_at": "2026-12-19T12:26:08.948Z",
-    "created_at": "2026-12-19T12:26:08.948Z",
+    "retrieved_at": "2026-12-20T12:32:13.588Z",
+    "created_at": "2026-12-20T12:32:13.588Z",
     "evidence": {
      "kind": "page",
      "chars": 3773,
@@ -13709,7 +13709,7 @@
    "revision": 1,
    "evidence_hash": "77ff56dae8537337",
    "first_seen_at": "2026-12-18T12:57:04.464Z",
-   "last_seen_at": "2026-12-18T12:57:04.464Z",
+   "last_seen_at": "2026-12-20T12:32:13.588Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_448_61311.html",
    "article": {
     "id": "n-a1bbcebdf267",
@@ -13727,8 +13727,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_448_61311.html",
     "also": [],
     "published_at": "2026-12-18T07:00:00.000Z",
-    "retrieved_at": "2026-12-18T12:57:04.464Z",
-    "created_at": "2026-12-18T12:57:04.464Z",
+    "retrieved_at": "2026-12-20T12:32:13.588Z",
+    "created_at": "2026-12-20T12:32:13.588Z",
     "evidence": {
      "kind": "page",
      "chars": 6426,
@@ -13738,14 +13738,14 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 2.5,
+     "score": 2,
      "why": {
       "source": 1,
       "categories": [
        "energie"
       ],
       "core": false,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
@@ -13784,7 +13784,7 @@
    "revision": 1,
    "evidence_hash": "7d8d59c5008746a3",
    "first_seen_at": "2026-12-19T12:26:08.948Z",
-   "last_seen_at": "2026-12-19T12:26:08.948Z",
+   "last_seen_at": "2026-12-20T12:32:13.588Z",
    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
    "article": {
     "id": "n-4d9d849d4b62",
@@ -13802,8 +13802,8 @@
     "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
     "also": [],
     "published_at": "2026-12-18T14:00:00.000Z",
-    "retrieved_at": "2026-12-19T12:26:08.948Z",
-    "created_at": "2026-12-19T12:26:08.948Z",
+    "retrieved_at": "2026-12-20T12:32:13.588Z",
+    "created_at": "2026-12-20T12:32:13.588Z",
     "evidence": {
      "kind": "page",
      "chars": 9526,
@@ -13813,14 +13813,14 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 2.5,
+     "score": 2,
      "why": {
       "source": 1,
       "categories": [
        "zinsen"
       ],
       "core": false,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
