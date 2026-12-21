@@ -655,7 +655,7 @@
    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bssi_m_r2?format=JSON&lang=EN&geo=EA21&sinceTimePeriod=2023-12&indic=BS-ESI-I&s_adj=SA",
    "source_updated_at": "2026-11-27T10:00:00.000Z",
    "geo_used": "EA21",
-   "last_success_at": "2026-12-14T22:39:31.190Z",
+   "last_success_at": "2026-12-21T12:59:01.762Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -871,9 +871,9 @@
     }
    },
    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&lang=EN&geo=EA21&sinceTimePeriod=2023-Q1&unit=CLV_PCH_PRE&s_adj=SCA&na_item=B1GQ",
-   "source_updated_at": "2026-12-09T22:00:00.000Z",
+   "source_updated_at": "2026-12-18T10:00:00.000Z",
    "geo_used": "EA21",
-   "last_success_at": "2026-12-14T22:39:31.190Z",
+   "last_success_at": "2026-12-21T12:59:01.762Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -1340,9 +1340,9 @@
     }
    },
    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&lang=EN&geo=EA&sinceTimePeriod=2023-12&unit=RCH_A&coicop18=TOTAL",
-   "source_updated_at": "2026-12-01T10:00:00.000Z",
+   "source_updated_at": "2026-12-17T10:00:00.000Z",
    "geo_used": "EA",
-   "last_success_at": "2026-12-14T22:39:31.190Z",
+   "last_success_at": "2026-12-21T12:59:01.762Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -1814,9 +1814,9 @@
     }
    },
    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&lang=EN&geo=EA&sinceTimePeriod=2023-12&unit=RCH_A&coicop18=TOT_X_NRG_FOOD",
-   "source_updated_at": "2026-12-01T10:00:00.000Z",
+   "source_updated_at": "2026-12-17T10:00:00.000Z",
    "geo_used": "EA",
-   "last_success_at": "2026-12-14T22:39:31.190Z",
+   "last_success_at": "2026-12-21T12:59:01.762Z",
    "last_fetch_status": "ok",
    "last_error": null
   },
@@ -2426,98 +2426,15 @@
    "source_updated_at": "2026-11-25T13:42:53.000Z",
    "geo_used": null,
    "last_success_at": "2026-12-14T22:39:31.190Z",
-   "last_fetch_status": "ok",
-   "last_error": null
+   "last_fetch_status": "failed",
+   "last_error": "HTTP 403",
+   "last_failure_at": "2026-12-21T12:59:01.762Z"
   },
   "ECB_DFR": {
    "adapter": "ecb",
    "ref": "FM/D.U2.EUR.4F.KR.DFR.LEV",
    "frequency": "D",
    "obs": {
-    "2026-09-16": {
-     "v": 2.5,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.5,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-09-17": {
-     "v": 2.5,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.5,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-09-18": {
-     "v": 2.5,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.5,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-09-19": {
-     "v": 2.5,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.5,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-09-20": {
-     "v": 2.5,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.5,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-09-21": {
-     "v": 2.5,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.5,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
-    "2026-09-22": {
-     "v": 2.5,
-     "rev": 1,
-     "first_seen_at": "2026-10-09T11:00:01.098Z",
-     "history": [
-      {
-       "v": 2.5,
-       "rev": 1,
-       "seen_at": "2026-10-09T11:00:01.098Z"
-      }
-     ]
-    },
     "2026-09-23": {
      "v": 2.5,
      "rev": 1,
@@ -3513,12 +3430,96 @@
        "seen_at": "2026-12-14T22:39:31.190Z"
       }
      ]
+    },
+    "2026-12-15": {
+     "v": 2.5,
+     "rev": 1,
+     "first_seen_at": "2026-12-21T12:59:01.762Z",
+     "history": [
+      {
+       "v": 2.5,
+       "rev": 1,
+       "seen_at": "2026-12-21T12:59:01.762Z"
+      }
+     ]
+    },
+    "2026-12-16": {
+     "v": 2.5,
+     "rev": 1,
+     "first_seen_at": "2026-12-21T12:59:01.762Z",
+     "history": [
+      {
+       "v": 2.5,
+       "rev": 1,
+       "seen_at": "2026-12-21T12:59:01.762Z"
+      }
+     ]
+    },
+    "2026-12-17": {
+     "v": 2.5,
+     "rev": 1,
+     "first_seen_at": "2026-12-21T12:59:01.762Z",
+     "history": [
+      {
+       "v": 2.5,
+       "rev": 1,
+       "seen_at": "2026-12-21T12:59:01.762Z"
+      }
+     ]
+    },
+    "2026-12-18": {
+     "v": 2.5,
+     "rev": 1,
+     "first_seen_at": "2026-12-21T12:59:01.762Z",
+     "history": [
+      {
+       "v": 2.5,
+       "rev": 1,
+       "seen_at": "2026-12-21T12:59:01.762Z"
+      }
+     ]
+    },
+    "2026-12-19": {
+     "v": 2.5,
+     "rev": 1,
+     "first_seen_at": "2026-12-21T12:59:01.762Z",
+     "history": [
+      {
+       "v": 2.5,
+       "rev": 1,
+       "seen_at": "2026-12-21T12:59:01.762Z"
+      }
+     ]
+    },
+    "2026-12-20": {
+     "v": 2.5,
+     "rev": 1,
+     "first_seen_at": "2026-12-21T12:59:01.762Z",
+     "history": [
+      {
+       "v": 2.5,
+       "rev": 1,
+       "seen_at": "2026-12-21T12:59:01.762Z"
+      }
+     ]
+    },
+    "2026-12-21": {
+     "v": 2.5,
+     "rev": 1,
+     "first_seen_at": "2026-12-21T12:59:01.762Z",
+     "history": [
+      {
+       "v": 2.5,
+       "rev": 1,
+       "seen_at": "2026-12-21T12:59:01.762Z"
+      }
+     ]
     }
    },
-   "source_url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&startPeriod=2026-09-30",
-   "source_updated_at": "2026-12-14T00:36:14.000Z",
+   "source_url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&startPeriod=2026-10-07",
+   "source_updated_at": "2026-12-21T00:36:42.000Z",
    "geo_used": "U2 (Euroraum, wechselnde Zusammensetzung)",
-   "last_success_at": "2026-12-14T22:39:31.190Z",
+   "last_success_at": "2026-12-21T12:59:01.762Z",
    "last_fetch_status": "ok",
    "last_error": null,
    "last_failure_at": "2026-12-07T17:00:02.230Z"
@@ -4114,8 +4115,9 @@
    "source_updated_at": "2026-12-01T16:58:43.000Z",
    "geo_used": null,
    "last_success_at": "2026-12-14T22:39:31.190Z",
-   "last_fetch_status": "ok",
-   "last_error": null
+   "last_fetch_status": "failed",
+   "last_error": "HTTP 403",
+   "last_failure_at": "2026-12-21T12:59:01.762Z"
   },
   "EU_GAS": {
    "adapter": "fred",
@@ -4703,8 +4705,9 @@
    "source_updated_at": "2026-12-01T16:58:48.000Z",
    "geo_used": null,
    "last_success_at": "2026-12-14T22:39:31.190Z",
-   "last_fetch_status": "ok",
-   "last_error": null
+   "last_fetch_status": "failed",
+   "last_error": "HTTP 403",
+   "last_failure_at": "2026-12-21T12:59:01.762Z"
   },
   "EA_CISS": {
    "adapter": "ecb",
@@ -6601,9 +6604,9 @@
    "source_updated_at": "2026-12-14T11:47:48.000Z",
    "geo_used": "U2 (Euroraum, wechselnde Zusammensetzung)",
    "last_success_at": "2026-12-14T22:39:31.190Z",
-   "last_fetch_status": "ok",
-   "last_error": null,
-   "last_failure_at": "2026-12-07T17:00:02.230Z"
+   "last_fetch_status": "failed",
+   "last_error": "Zeitüberschreitung nach 20 s",
+   "last_failure_at": "2026-12-21T12:59:01.762Z"
   },
   "EA_HY_OAS": {
    "adapter": "fred",
@@ -7695,8 +7698,9 @@
    "source_updated_at": "2026-12-14T15:19:04.000Z",
    "geo_used": null,
    "last_success_at": "2026-12-14T22:39:31.190Z",
-   "last_fetch_status": "ok",
-   "last_error": null
+   "last_fetch_status": "failed",
+   "last_error": "HTTP 403",
+   "last_failure_at": "2026-12-21T12:59:01.762Z"
   },
   "US_HY_OAS": {
    "adapter": "fred",
@@ -8788,8 +8792,9 @@
    "source_updated_at": "2026-12-14T15:16:46.000Z",
    "geo_used": null,
    "last_success_at": "2026-12-14T22:39:31.190Z",
-   "last_fetch_status": "ok",
-   "last_error": null
+   "last_fetch_status": "failed",
+   "last_error": "Abruflimit von 30 Anfragen erreicht",
+   "last_failure_at": "2026-12-21T12:59:01.762Z"
   },
   "VIX": {
    "adapter": "fred",
@@ -9901,8 +9906,9 @@
    "source_updated_at": "2026-12-14T14:38:35.000Z",
    "geo_used": null,
    "last_success_at": "2026-12-14T22:39:31.190Z",
-   "last_fetch_status": "ok",
-   "last_error": null
+   "last_fetch_status": "failed",
+   "last_error": "Abruflimit von 30 Anfragen erreicht",
+   "last_failure_at": "2026-12-21T12:59:01.762Z"
   },
   "US_PROFITS_YOY": {
    "adapter": "fred",
@@ -10106,8 +10112,9 @@
    "source_updated_at": "2026-11-25T13:56:56.000Z",
    "geo_used": null,
    "last_success_at": "2026-12-14T22:39:31.190Z",
-   "last_fetch_status": "ok",
-   "last_error": null
+   "last_fetch_status": "failed",
+   "last_error": "Abruflimit von 30 Anfragen erreicht",
+   "last_failure_at": "2026-12-21T12:59:01.762Z"
   },
   "US_INFO_INV_YOY": {
    "adapter": "fred",
@@ -10316,8 +10323,9 @@
    "source_updated_at": "2026-11-25T13:55:30.000Z",
    "geo_used": null,
    "last_success_at": "2026-12-14T22:39:31.190Z",
-   "last_fetch_status": "ok",
-   "last_error": null
+   "last_fetch_status": "failed",
+   "last_error": "Abruflimit von 30 Anfragen erreicht",
+   "last_failure_at": "2026-12-21T12:59:01.762Z"
   }
  }
 }

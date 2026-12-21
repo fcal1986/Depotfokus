@@ -1,11 +1,11 @@
 {
  "scenario_set_id": "macro-2026-10-09_2029-10-09",
- "last_attempt_at": "2026-12-14T22:39:31.190Z",
+ "last_attempt_at": "2026-12-21T12:59:01.762Z",
  "last_attempt_result": "new_snapshot",
  "last_attempt_note": "Unverändert seit der Vorwoche: Neue Daten haben die gerundeten Werte nicht verschoben.",
- "last_attempt_snapshot_id": "2026-W51",
- "last_successful_evaluation_at": "2026-12-14T22:39:31.190Z",
- "next_scheduled_run": "2026-12-21T06:20:00.000Z",
+ "last_attempt_snapshot_id": "2026-W52",
+ "last_successful_evaluation_at": "2026-12-21T12:59:01.762Z",
+ "next_scheduled_run": "2026-12-28T06:20:00.000Z",
  "schedule": "Montag 07:20 Uhr (Europe/Berlin); manuell über Actions › Szenario-Monitor › Run workflow",
  "sources": {
   "EA_ESI": {
@@ -33,64 +33,46 @@
    "latest": "2026-11"
   },
   "US_CORE_PCE": {
-   "status": "ok",
-   "new": 0,
-   "revised": 0,
-   "latest": "2026-10"
+   "status": "failed",
+   "error": "HTTP 403"
   },
   "ECB_DFR": {
    "status": "ok",
-   "new": 14,
+   "new": 7,
    "revised": 0,
-   "latest": "2026-12-14"
+   "latest": "2026-12-21"
   },
   "BRENT_YOY": {
-   "status": "ok",
-   "new": 0,
-   "revised": 0,
-   "latest": "2026-10"
+   "status": "failed",
+   "error": "HTTP 403"
   },
   "EU_GAS": {
-   "status": "ok",
-   "new": 0,
-   "revised": 0,
-   "latest": "2026-10"
+   "status": "failed",
+   "error": "HTTP 403"
   },
   "EA_CISS": {
-   "status": "ok",
-   "new": 10,
-   "revised": 43,
-   "latest": "2026-12-11"
+   "status": "failed",
+   "error": "Zeitüberschreitung nach 20 s"
   },
   "EA_HY_OAS": {
-   "status": "ok",
-   "new": 5,
-   "revised": 0,
-   "latest": "2026-12-11"
+   "status": "failed",
+   "error": "HTTP 403"
   },
   "US_HY_OAS": {
-   "status": "ok",
-   "new": 5,
-   "revised": 0,
-   "latest": "2026-12-11"
+   "status": "failed",
+   "error": "Abruflimit von 30 Anfragen erreicht"
   },
   "VIX": {
-   "status": "ok",
-   "new": 5,
-   "revised": 4,
-   "latest": "2026-12-11"
+   "status": "failed",
+   "error": "Abruflimit von 30 Anfragen erreicht"
   },
   "US_PROFITS_YOY": {
-   "status": "ok",
-   "new": 0,
-   "revised": 0,
-   "latest": "2026-Q3"
+   "status": "failed",
+   "error": "Abruflimit von 30 Anfragen erreicht"
   },
   "US_INFO_INV_YOY": {
-   "status": "ok",
-   "new": 0,
-   "revised": 0,
-   "latest": "2026-Q3"
+   "status": "failed",
+   "error": "Abruflimit von 30 Anfragen erreicht"
   }
  },
  "reliable": true
