@@ -1,32 +1,237 @@
 {
- "date": "2026-12-21",
- "generated_at": "2026-12-21T15:40:53.891Z",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T14:16:25.186Z",
  "result": "items",
  "note": null,
  "items": [
   {
-   "id": "n-86b8c4b60566",
-   "event_id": "e86b8c4b60566",
+   "id": "n-e235e4aa1311",
+   "event_id": "ee235e4aa1311",
    "revision": 1,
    "source": {
-    "id": "ecb",
-    "name": "Europäische Zentralbank",
-    "short": "EZB",
-    "region": "Euroraum",
-    "license": "Wiedergabe mit Quellenangabe erlaubt (EZB-Disclaimer, Copyright)",
-    "license_url": "https://www.ecb.europa.eu/home/disclaimer/html/index.en.html"
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
    },
-   "original_title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "original_title": "Potenzieller Treibhauseffekt verwendeter fluorierter Treibhausgase sinkt 2025 um 8,4 %",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html",
    "also": [],
-   "published_at": "2026-12-21T11:00:00.000Z",
-   "retrieved_at": "2026-12-21T15:40:53.891Z",
-   "created_at": "2026-12-21T15:40:53.891Z",
+   "published_at": "2026-12-22T07:00:00.000Z",
+   "retrieved_at": "2026-12-22T14:16:25.186Z",
+   "created_at": "2026-12-22T14:16:25.186Z",
    "evidence": {
     "kind": "page",
-    "chars": 3629,
+    "chars": 4246,
     "truncated": false,
-    "hash": "5feab2f32534b9b8"
+    "hash": "720e95858b3903ef"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 3.5,
+    "why": {
+     "source": 1,
+     "categories": [
+      "energie",
+      "preise"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Potenzieller Treibhauseffekt verwendeter fluorierter Treibhausgase sinkt 2025 um 8,4 %",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "WIESBADEN – Die von der deutschen Wirtschaft im Jahr 2025 eingesetzte Menge an fluorierten Treibhausgasen entsprach 5,7 Millionen Tonnen CO 2 -Äquivalenten."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "energie",
+    "preise"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-22",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-efd3e0a0f441",
+   "event_id": "eefd3e0a0f441",
+   "revision": 1,
+   "source": {
+    "id": "fao",
+    "name": "Ernährungs- und Landwirtschaftsorganisation der UN",
+    "short": "FAO",
+    "region": "Welt",
+    "license": "Wiedergabe mit Quellenangabe (FAO Copyright, CC BY-NC-SA 3.0 IGO)",
+    "license_url": "https://www.fao.org/contact-us/terms/en/"
+   },
+   "original_title": "FAO Statistical Yearbook 2026 sheds new light on agricultural research, employment and sustainability",
+   "url": "https://www.fao.org/newsroom/detail/fao-statistical-yearbook-2026-sheds-new-light-on-agricultural-research--employment-and-sustainability/en",
+   "also": [],
+   "published_at": "2026-12-22T12:00:00.000Z",
+   "retrieved_at": "2026-12-22T14:16:25.186Z",
+   "created_at": "2026-12-22T14:16:25.186Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 4587,
+    "truncated": false,
+    "hash": "1a98eb16d625ac52"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 3.3,
+    "why": {
+     "source": 0.8,
+     "categories": [
+      "lebensmittel",
+      "preise"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "FAO Statistical Yearbook 2026 sheds new light on agricultural research, employment and sustainability",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Agrifood systems employed 43.8 percent of working women worldwide in 2023, compared with 37.3 percent of working men."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "lebensmittel",
+    "preise"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-22",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-e0f48b1b0a02",
+   "event_id": "ee0f48b1b0a02",
+   "revision": 1,
+   "source": {
+    "id": "destatis",
+    "name": "Statistisches Bundesamt",
+    "short": "Destatis",
+    "region": "Deutschland",
+    "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+    "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+   },
+   "original_title": "Herbstaussaat zur Ernte 2027: Anbau von Wintergetreide nahezu unverändert",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_454_41241.html",
+   "also": [],
+   "published_at": "2026-12-22T07:00:00.000Z",
+   "retrieved_at": "2026-12-22T14:16:25.186Z",
+   "created_at": "2026-12-22T14:16:25.186Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 2846,
+    "truncated": false,
+    "hash": "f27208745960dcdd"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.5,
+    "why": {
+     "source": 1,
+     "categories": [
+      "lebensmittel"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Herbstaussaat zur Ernte 2027: Anbau von Wintergetreide nahezu unverändert",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "WIESBADEN – Im Herbst 2026 haben die landwirtschaftlichen Betriebe in Deutschland auf 4,9 Millionen Hektar Ackerland Wintergetreide für die kommende Erntesaison 2027 ausgesät."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "lebensmittel"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-22",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-53f9109bf8c3",
+   "event_id": "e53f9109bf8c3",
+   "revision": 1,
+   "source": {
+    "id": "fed",
+    "name": "Federal Reserve",
+    "short": "Fed",
+    "region": "USA",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.federalreserve.gov/disclaimer.htm"
+   },
+   "original_title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "also": [],
+   "published_at": "2026-12-21T21:00:00.000Z",
+   "retrieved_at": "2026-12-22T14:16:25.186Z",
+   "created_at": "2026-12-22T14:16:25.186Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 980,
+    "truncated": false,
+    "hash": "574552b48198f7ea"
    },
    "pipeline_version": "1.0.0",
    "model": null,
@@ -42,12 +247,12 @@
      "sensational": false
     }
    },
-   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
    "kurzfassung": null,
    "facts": [
     {
      "text": null,
-     "quote": "The European Central Bank (ECB) today published its updated macroprudential policy strategy for the banking sector, drawing on the experience gained since 2014 when the ECB assumed macroprudential responsibilities for capital-based measures."
+     "quote": "The Federal Reserve Board on Monday announced that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect."
     }
    ],
    "numbers": [],
@@ -72,49 +277,49 @@
    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
   },
   {
-   "id": "n-c62b4087c91b",
-   "event_id": "ec62b4087c91b",
+   "id": "n-a5740571c5e9",
+   "event_id": "ea5740571c5e9",
    "revision": 1,
    "source": {
-    "id": "eia",
-    "name": "U.S. Energy Information Administration",
-    "short": "EIA",
-    "region": "USA/Welt",
-    "license": "US-Bundesbehörde, gemeinfrei",
-    "license_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    "id": "bundesbank",
+    "name": "Deutsche Bundesbank",
+    "short": "Bundesbank",
+    "region": "Deutschland",
+    "license": "Nachdruck mit Quellenangabe gestattet",
+    "license_url": "https://www.bundesbank.de/de/service/impressum"
    },
-   "original_title": "EU natural gas storage levels are the lowest since 2012",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+   "original_title": "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %",
+   "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
    "also": [],
-   "published_at": "2026-12-21T14:00:00.000Z",
-   "retrieved_at": "2026-12-21T15:40:53.891Z",
-   "created_at": "2026-12-21T15:40:53.891Z",
+   "published_at": "2026-12-22T12:00:00.000Z",
+   "retrieved_at": "2026-12-22T14:16:25.186Z",
+   "created_at": "2026-12-22T14:16:25.186Z",
    "evidence": {
     "kind": "page",
-    "chars": 7567,
+    "chars": 1401,
     "truncated": false,
-    "hash": "daffa398f1cf4780"
+    "hash": "dbbf8598e10aea50"
    },
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 2.3,
+    "score": 2.4,
     "why": {
-     "source": 0.8,
+     "source": 0.9,
      "categories": [
-      "energie"
+      "zinsen"
      ],
      "core": false,
      "fresh": true,
      "sensational": false
     }
    },
-   "title": "EU natural gas storage levels are the lowest since 2012",
+   "title": "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %",
    "kurzfassung": null,
    "facts": [
     {
      "text": null,
-     "quote": "Data source: Converted to billion cubic feet based on data from Gas Infrastructure Europe’s Aggregated Gas Storage Inventory ."
+     "quote": "Die Deutsche Bundesbank berechnet nach den gesetzlichen Vorgaben des § 247 Abs."
     }
    ],
    "numbers": [],
@@ -122,7 +327,7 @@
    "finanzwirkung": null,
    "naechstes": null,
    "categories": [
-    "energie"
+    "zinsen"
    ],
    "regions": [],
    "sectors": [],
@@ -132,7 +337,7 @@
    },
    "glossary": [],
    "scenario_link": null,
-   "event_date": "2026-12-21",
+   "event_date": "2026-12-22",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",

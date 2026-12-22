@@ -157,7 +157,12 @@
   "bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026": "e3cbc441ab394",
   "ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf": "ee465b110fb00",
   "ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html": "e86b8c4b60566",
-  "eia.gov/todayinenergy/detail.php?id=68645": "ec62b4087c91b"
+  "eia.gov/todayinenergy/detail.php?id=68645": "ec62b4087c91b",
+  "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html": "ee235e4aa1311",
+  "fao.org/newsroom/detail/fao-statistical-yearbook-2026-sheds-new-light-on-agricultural-research--employment-and-sustainability/en": "eefd3e0a0f441",
+  "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_454_41241.html": "ee0f48b1b0a02",
+  "federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm": "e53f9109bf8c3",
+  "bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710": "ea5740571c5e9"
  },
  "events": {
   "ebd4c87ff6729": {
@@ -14146,6 +14151,385 @@
     "glossary": [],
     "scenario_link": null,
     "event_date": "2026-12-21",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "ee235e4aa1311": {
+   "revision": 1,
+   "evidence_hash": "720e95858b3903ef",
+   "first_seen_at": "2026-12-22T14:16:25.186Z",
+   "last_seen_at": "2026-12-22T14:16:25.186Z",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html",
+   "article": {
+    "id": "n-e235e4aa1311",
+    "event_id": "ee235e4aa1311",
+    "revision": 1,
+    "source": {
+     "id": "destatis",
+     "name": "Statistisches Bundesamt",
+     "short": "Destatis",
+     "region": "Deutschland",
+     "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+     "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+    },
+    "original_title": "Potenzieller Treibhauseffekt verwendeter fluorierter Treibhausgase sinkt 2025 um 8,4 %",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html",
+    "also": [],
+    "published_at": "2026-12-22T07:00:00.000Z",
+    "retrieved_at": "2026-12-22T14:16:25.186Z",
+    "created_at": "2026-12-22T14:16:25.186Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 4246,
+     "truncated": false,
+     "hash": "720e95858b3903ef"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 3.5,
+     "why": {
+      "source": 1,
+      "categories": [
+       "energie",
+       "preise"
+      ],
+      "core": false,
+      "fresh": true,
+      "sensational": false
+     }
+    },
+    "title": "Potenzieller Treibhauseffekt verwendeter fluorierter Treibhausgase sinkt 2025 um 8,4 %",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "WIESBADEN – Die von der deutschen Wirtschaft im Jahr 2025 eingesetzte Menge an fluorierten Treibhausgasen entsprach 5,7 Millionen Tonnen CO 2 -Äquivalenten."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "energie",
+     "preise"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-22",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "eefd3e0a0f441": {
+   "revision": 1,
+   "evidence_hash": "1a98eb16d625ac52",
+   "first_seen_at": "2026-12-22T14:16:25.186Z",
+   "last_seen_at": "2026-12-22T14:16:25.186Z",
+   "url": "https://www.fao.org/newsroom/detail/fao-statistical-yearbook-2026-sheds-new-light-on-agricultural-research--employment-and-sustainability/en",
+   "article": {
+    "id": "n-efd3e0a0f441",
+    "event_id": "eefd3e0a0f441",
+    "revision": 1,
+    "source": {
+     "id": "fao",
+     "name": "Ernährungs- und Landwirtschaftsorganisation der UN",
+     "short": "FAO",
+     "region": "Welt",
+     "license": "Wiedergabe mit Quellenangabe (FAO Copyright, CC BY-NC-SA 3.0 IGO)",
+     "license_url": "https://www.fao.org/contact-us/terms/en/"
+    },
+    "original_title": "FAO Statistical Yearbook 2026 sheds new light on agricultural research, employment and sustainability",
+    "url": "https://www.fao.org/newsroom/detail/fao-statistical-yearbook-2026-sheds-new-light-on-agricultural-research--employment-and-sustainability/en",
+    "also": [],
+    "published_at": "2026-12-22T12:00:00.000Z",
+    "retrieved_at": "2026-12-22T14:16:25.186Z",
+    "created_at": "2026-12-22T14:16:25.186Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 4587,
+     "truncated": false,
+     "hash": "1a98eb16d625ac52"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 3.3,
+     "why": {
+      "source": 0.8,
+      "categories": [
+       "lebensmittel",
+       "preise"
+      ],
+      "core": false,
+      "fresh": true,
+      "sensational": false
+     }
+    },
+    "title": "FAO Statistical Yearbook 2026 sheds new light on agricultural research, employment and sustainability",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "Agrifood systems employed 43.8 percent of working women worldwide in 2023, compared with 37.3 percent of working men."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "lebensmittel",
+     "preise"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-22",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "ee0f48b1b0a02": {
+   "revision": 1,
+   "evidence_hash": "f27208745960dcdd",
+   "first_seen_at": "2026-12-22T14:16:25.186Z",
+   "last_seen_at": "2026-12-22T14:16:25.186Z",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_454_41241.html",
+   "article": {
+    "id": "n-e0f48b1b0a02",
+    "event_id": "ee0f48b1b0a02",
+    "revision": 1,
+    "source": {
+     "id": "destatis",
+     "name": "Statistisches Bundesamt",
+     "short": "Destatis",
+     "region": "Deutschland",
+     "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+     "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+    },
+    "original_title": "Herbstaussaat zur Ernte 2027: Anbau von Wintergetreide nahezu unverändert",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_454_41241.html",
+    "also": [],
+    "published_at": "2026-12-22T07:00:00.000Z",
+    "retrieved_at": "2026-12-22T14:16:25.186Z",
+    "created_at": "2026-12-22T14:16:25.186Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 2846,
+     "truncated": false,
+     "hash": "f27208745960dcdd"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 2.5,
+     "why": {
+      "source": 1,
+      "categories": [
+       "lebensmittel"
+      ],
+      "core": false,
+      "fresh": true,
+      "sensational": false
+     }
+    },
+    "title": "Herbstaussaat zur Ernte 2027: Anbau von Wintergetreide nahezu unverändert",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "WIESBADEN – Im Herbst 2026 haben die landwirtschaftlichen Betriebe in Deutschland auf 4,9 Millionen Hektar Ackerland Wintergetreide für die kommende Erntesaison 2027 ausgesät."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "lebensmittel"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-22",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "e53f9109bf8c3": {
+   "revision": 1,
+   "evidence_hash": "574552b48198f7ea",
+   "first_seen_at": "2026-12-22T14:16:25.186Z",
+   "last_seen_at": "2026-12-22T14:16:25.186Z",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "article": {
+    "id": "n-53f9109bf8c3",
+    "event_id": "e53f9109bf8c3",
+    "revision": 1,
+    "source": {
+     "id": "fed",
+     "name": "Federal Reserve",
+     "short": "Fed",
+     "region": "USA",
+     "license": "US-Bundesbehörde, gemeinfrei",
+     "license_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    "original_title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "also": [],
+    "published_at": "2026-12-21T21:00:00.000Z",
+    "retrieved_at": "2026-12-22T14:16:25.186Z",
+    "created_at": "2026-12-22T14:16:25.186Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 980,
+     "truncated": false,
+     "hash": "574552b48198f7ea"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 2.5,
+     "why": {
+      "source": 1,
+      "categories": [
+       "zinsen"
+      ],
+      "core": false,
+      "fresh": true,
+      "sensational": false
+     }
+    },
+    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "The Federal Reserve Board on Monday announced that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "zinsen"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-21",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "ea5740571c5e9": {
+   "revision": 1,
+   "evidence_hash": "dbbf8598e10aea50",
+   "first_seen_at": "2026-12-22T14:16:25.186Z",
+   "last_seen_at": "2026-12-22T14:16:25.186Z",
+   "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+   "article": {
+    "id": "n-a5740571c5e9",
+    "event_id": "ea5740571c5e9",
+    "revision": 1,
+    "source": {
+     "id": "bundesbank",
+     "name": "Deutsche Bundesbank",
+     "short": "Bundesbank",
+     "region": "Deutschland",
+     "license": "Nachdruck mit Quellenangabe gestattet",
+     "license_url": "https://www.bundesbank.de/de/service/impressum"
+    },
+    "original_title": "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %",
+    "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+    "also": [],
+    "published_at": "2026-12-22T12:00:00.000Z",
+    "retrieved_at": "2026-12-22T14:16:25.186Z",
+    "created_at": "2026-12-22T14:16:25.186Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 1401,
+     "truncated": false,
+     "hash": "dbbf8598e10aea50"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 2.4,
+     "why": {
+      "source": 0.9,
+      "categories": [
+       "zinsen"
+      ],
+      "core": false,
+      "fresh": true,
+      "sensational": false
+     }
+    },
+    "title": "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "Die Deutsche Bundesbank berechnet nach den gesetzlichen Vorgaben des § 247 Abs."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "zinsen"
+    ],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-22",
     "words": 0,
     "length_ok": false,
     "status": "kurzmeldung",
