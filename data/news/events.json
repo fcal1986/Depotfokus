@@ -164,7 +164,8 @@
   "federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm": "e53f9109bf8c3",
   "bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710": "ea5740571c5e9",
   "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_456_441.html": "eb0affd5e1502",
-  "bea.gov/news/2026/personal-income-and-outlays-november-2026": "e486a969696d3"
+  "bea.gov/news/2026/personal-income-and-outlays-november-2026": "e486a969696d3",
+  "destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html": "eb0307ff3324f"
  },
  "events": {
   "ebd4c87ff6729": {
@@ -14543,7 +14544,7 @@
    "revision": 1,
    "evidence_hash": "b06e90f6a8fad6f1",
    "first_seen_at": "2026-12-23T13:58:47.365Z",
-   "last_seen_at": "2026-12-24T14:01:28.398Z",
+   "last_seen_at": "2026-12-25T13:58:44.848Z",
    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_456_441.html",
    "article": {
     "id": "n-b0affd5e1502",
@@ -14561,8 +14562,8 @@
     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_456_441.html",
     "also": [],
     "published_at": "2026-12-23T07:00:00.000Z",
-    "retrieved_at": "2026-12-24T14:01:28.398Z",
-    "created_at": "2026-12-24T14:01:28.398Z",
+    "retrieved_at": "2026-12-25T13:58:44.848Z",
+    "created_at": "2026-12-25T13:58:44.848Z",
     "evidence": {
      "kind": "page",
      "chars": 3592,
@@ -14669,6 +14670,81 @@
     "finanzwirkung": null,
     "naechstes": null,
     "categories": [],
+    "regions": [],
+    "sectors": [],
+    "companies": [],
+    "dividend": {
+     "status": "nicht erwähnt"
+    },
+    "glossary": [],
+    "scenario_link": null,
+    "event_date": "2026-12-23",
+    "words": 0,
+    "length_ok": false,
+    "status": "kurzmeldung",
+    "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+   },
+   "history": []
+  },
+  "eb0307ff3324f": {
+   "revision": 1,
+   "evidence_hash": "cb99d9671d7cb701",
+   "first_seen_at": "2026-12-25T13:58:44.848Z",
+   "last_seen_at": "2026-12-25T13:58:44.848Z",
+   "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html",
+   "article": {
+    "id": "n-b0307ff3324f",
+    "event_id": "eb0307ff3324f",
+    "revision": 1,
+    "source": {
+     "id": "destatis",
+     "name": "Statistisches Bundesamt",
+     "short": "Destatis",
+     "region": "Deutschland",
+     "license": "Datenlizenz Deutschland – Namensnennung – 2.0",
+     "license_url": "https://www.destatis.de/DE/Service/Impressum/copyright-genehmigung.html"
+    },
+    "original_title": "Importpreise im November 2026: +11,3 % gegenüber November 2025",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html",
+    "also": [],
+    "published_at": "2026-12-23T07:00:00.000Z",
+    "retrieved_at": "2026-12-25T13:58:44.848Z",
+    "created_at": "2026-12-25T13:58:44.848Z",
+    "evidence": {
+     "kind": "page",
+     "chars": 7616,
+     "truncated": false,
+     "hash": "cb99d9671d7cb701"
+    },
+    "pipeline_version": "1.0.0",
+    "model": null,
+    "selection": {
+     "score": 2,
+     "why": {
+      "source": 1,
+      "categories": [
+       "industrie"
+      ],
+      "core": false,
+      "fresh": false,
+      "sensational": false
+     }
+    },
+    "title": "Importpreise im November 2026: +11,3 % gegenüber November 2025",
+    "kurzfassung": null,
+    "facts": [
+     {
+      "text": null,
+      "quote": "WIESBADEN – Die Importpreise lagen im November 2026 um 11,3 % höher als im November 2025."
+     }
+    ],
+    "numbers": [],
+    "alltag": null,
+    "finanzwirkung": null,
+    "naechstes": null,
+    "categories": [
+     "industrie"
+    ],
     "regions": [],
     "sectors": [],
     "companies": [],
