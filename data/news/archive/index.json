@@ -1,6 +1,11 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "count": 0,
+   "result": "none"
+  },
+  {
    "date": "2026-12-25",
    "count": 2,
    "result": "items"
