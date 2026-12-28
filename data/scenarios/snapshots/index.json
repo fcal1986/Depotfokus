@@ -240,6 +240,26 @@
    "generated_at": "2026-12-21T12:59:01.762Z",
    "model_version": "1.0.0",
    "config_hash": "4bdc3a9385863038"
+  },
+  {
+   "snapshot_id": "2026-W53",
+   "week_id": "2026-W53",
+   "revision": 1,
+   "revision_of": null,
+   "status": "ok",
+   "display": {
+    "A": 50,
+    "B": 21,
+    "C": 29
+   },
+   "raw_weights": {
+    "A": 0.5014985850640161,
+    "B": 0.20723028652526412,
+    "C": 0.2912711284107197
+   },
+   "generated_at": "2026-12-28T14:17:23.495Z",
+   "model_version": "1.0.0",
+   "config_hash": "4bdc3a9385863038"
   }
  ]
 }
