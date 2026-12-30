@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T15:10:32.593Z",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T14:29:28.153Z",
  "result": "items",
  "note": null,
  "items": [
@@ -20,8 +20,8 @@
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
    "also": [],
    "published_at": "2026-12-29T14:00:00.000Z",
-   "retrieved_at": "2026-12-29T15:10:32.593Z",
-   "created_at": "2026-12-29T15:10:32.593Z",
+   "retrieved_at": "2026-12-30T14:29:28.153Z",
+   "created_at": "2026-12-30T14:29:28.153Z",
    "evidence": {
     "kind": "page",
     "chars": 7768,
@@ -31,7 +31,7 @@
    "pipeline_version": "1.0.0",
    "model": null,
    "selection": {
-    "score": 3.3,
+    "score": 2.8,
     "why": {
      "source": 0.8,
      "categories": [
@@ -39,7 +39,7 @@
       "industrie"
      ],
      "core": false,
-     "fresh": true,
+     "fresh": false,
      "sensational": false
     }
    },
@@ -68,6 +68,140 @@
    "glossary": [],
    "scenario_link": null,
    "event_date": "2026-12-29",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-a24744187ada",
+   "event_id": "ea24744187ada",
+   "revision": 1,
+   "source": {
+    "id": "fed",
+    "name": "Federal Reserve",
+    "short": "Fed",
+    "region": "USA",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.federalreserve.gov/disclaimer.htm"
+   },
+   "original_title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "also": [],
+   "published_at": "2026-12-29T19:00:00.000Z",
+   "retrieved_at": "2026-12-30T14:29:28.153Z",
+   "created_at": "2026-12-30T14:29:28.153Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 2056,
+    "truncated": false,
+    "hash": "659f1918becadb19"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.5,
+    "why": {
+     "source": 1,
+     "categories": [
+      "industrie"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "The Federal Reserve Board and the Federal Deposit Insurance Corporation today announced the 2027 updated Community Reinvestment Act (CRA) \"small bank\" and \"intermediate small bank\" asset-size thresholds under their currently applicable CRA regulations."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-29",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-f77419b58eb6",
+   "event_id": "ef77419b58eb6",
+   "revision": 1,
+   "source": {
+    "id": "eia",
+    "name": "U.S. Energy Information Administration",
+    "short": "EIA",
+    "region": "USA/Welt",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.eia.gov/about/copyrights_reuse.php"
+   },
+   "original_title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+   "also": [],
+   "published_at": "2026-12-30T14:00:00.000Z",
+   "retrieved_at": "2026-12-30T14:29:28.153Z",
+   "created_at": "2026-12-30T14:29:28.153Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 7917,
+    "truncated": false,
+    "hash": "7d3263c0578a809f"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.3,
+    "why": {
+     "source": 0.8,
+     "categories": [
+      "energie"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "Note: Volumes include intra-country shipments from Yanbu to other Red Sea ports within Saudi Arabia."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "energie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-30",
    "words": 0,
    "length_ok": false,
    "status": "kurzmeldung",
