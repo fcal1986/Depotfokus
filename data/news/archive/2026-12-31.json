@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T14:41:06.854Z",
+ "result": "items",
+ "items": [
+  {
+   "id": "n-c9f9695bc690",
+   "event_id": "ec9f9695bc690",
+   "revision": 2,
+   "source": {
+    "id": "eia",
+    "name": "U.S. Energy Information Administration",
+    "short": "EIA",
+    "region": "USA/Welt",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.eia.gov/about/copyrights_reuse.php"
+   },
+   "original_title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+   "also": [],
+   "published_at": "2026-12-29T14:00:00.000Z",
+   "retrieved_at": "2026-12-31T14:41:06.854Z",
+   "created_at": "2026-12-30T14:29:28.153Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 7807,
+    "truncated": false,
+    "hash": "2f6f12740b92cb3c"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.8,
+    "why": {
+     "source": 0.8,
+     "categories": [
+      "energie",
+      "industrie"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "revised_at": "2026-12-31T14:41:06.854Z",
+   "revision_note": "Die Quelle wurde seit der letzten Fassung geändert; Text und Belege neu geprüft.",
+   "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "energie",
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-29",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-b98952e2cfcb",
+   "event_id": "eb98952e2cfcb",
+   "revision": 1,
+   "source": {
+    "id": "fed",
+    "name": "Federal Reserve",
+    "short": "Fed",
+    "region": "USA",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.federalreserve.gov/disclaimer.htm"
+   },
+   "original_title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "also": [],
+   "published_at": "2026-12-30T19:00:00.000Z",
+   "retrieved_at": "2026-12-31T14:41:06.854Z",
+   "created_at": "2026-12-31T14:41:06.854Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 868,
+    "truncated": false,
+    "hash": "952ed53b9985a89e"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.5,
+    "why": {
+     "source": 1,
+     "categories": [],
+     "core": true,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on December 8–9, 2026."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-30",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-ef08e9737b91",
+   "event_id": "eef08e9737b91",
+   "revision": 1,
+   "source": {
+    "id": "fao",
+    "name": "Ernährungs- und Landwirtschaftsorganisation der UN",
+    "short": "FAO",
+    "region": "Welt",
+    "license": "Wiedergabe mit Quellenangabe (FAO Copyright, CC BY-NC-SA 3.0 IGO)",
+    "license_url": "https://www.fao.org/contact-us/terms/en/"
+   },
+   "original_title": "Gaza Strip: Farmers begin restoring damaged farmland amid widespread agricultural destruction, FAO-UNOSAT assessment finds",
+   "url": "https://www.fao.org/newsroom/detail/gaza-strip--farmers-begin-restoring-damaged-farmland-amid-widespread-agricultural-destruction--fao-unosat-assessment-finds/en",
+   "also": [],
+   "published_at": "2026-12-31T12:00:00.000Z",
+   "retrieved_at": "2026-12-31T14:41:06.854Z",
+   "created_at": "2026-12-31T14:41:06.854Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 4183,
+    "truncated": false,
+    "hash": "7eeabebb67dbe178"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2.3,
+    "why": {
+     "source": 0.8,
+     "categories": [
+      "lebensmittel"
+     ],
+     "core": false,
+     "fresh": true,
+     "sensational": false
+    }
+   },
+   "title": "Gaza Strip: Farmers begin restoring damaged farmland amid widespread agricultural destruction, FAO-UNOSAT assessment finds",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "FAO has provided farmers with financial and technical assistance to rent locally available equipment, clear rubble and rehabilitate damaged farmland, amid continued restrictions on the entry of agricultural machinery."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "lebensmittel"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-31",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  },
+  {
+   "id": "n-a24744187ada",
+   "event_id": "ea24744187ada",
+   "revision": 1,
+   "source": {
+    "id": "fed",
+    "name": "Federal Reserve",
+    "short": "Fed",
+    "region": "USA",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.federalreserve.gov/disclaimer.htm"
+   },
+   "original_title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "also": [],
+   "published_at": "2026-12-29T19:00:00.000Z",
+   "retrieved_at": "2026-12-31T14:41:06.854Z",
+   "created_at": "2026-12-31T14:41:06.854Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 2056,
+    "truncated": false,
+    "hash": "659f1918becadb19"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2,
+    "why": {
+     "source": 1,
+     "categories": [
+      "industrie"
+     ],
+     "core": false,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "The Federal Reserve Board and the Federal Deposit Insurance Corporation today announced the 2027 updated Community Reinvestment Act (CRA) \"small bank\" and \"intermediate small bank\" asset-size thresholds under their currently applicable CRA regulations."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [
+    "industrie"
+   ],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-29",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  }
+ ],
+ "held": []
+}
