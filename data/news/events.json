@@ -14855,7 +14855,7 @@
    "revision": 1,
    "evidence_hash": "659f1918becadb19",
    "first_seen_at": "2026-12-30T14:29:28.153Z",
-   "last_seen_at": "2026-12-31T14:41:06.854Z",
+   "last_seen_at": "2027-01-01T15:05:43.624Z",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
    "article": {
     "id": "n-a24744187ada",
@@ -14873,8 +14873,8 @@
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
     "also": [],
     "published_at": "2026-12-29T19:00:00.000Z",
-    "retrieved_at": "2026-12-31T14:41:06.854Z",
-    "created_at": "2026-12-31T14:41:06.854Z",
+    "retrieved_at": "2027-01-01T15:05:43.624Z",
+    "created_at": "2027-01-01T15:05:43.624Z",
     "evidence": {
      "kind": "page",
      "chars": 2056,
@@ -15005,7 +15005,7 @@
    "revision": 1,
    "evidence_hash": "952ed53b9985a89e",
    "first_seen_at": "2026-12-31T14:41:06.854Z",
-   "last_seen_at": "2026-12-31T14:41:06.854Z",
+   "last_seen_at": "2027-01-01T15:05:43.624Z",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
    "article": {
     "id": "n-b98952e2cfcb",
@@ -15023,8 +15023,8 @@
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
     "also": [],
     "published_at": "2026-12-30T19:00:00.000Z",
-    "retrieved_at": "2026-12-31T14:41:06.854Z",
-    "created_at": "2026-12-31T14:41:06.854Z",
+    "retrieved_at": "2027-01-01T15:05:43.624Z",
+    "created_at": "2027-01-01T15:05:43.624Z",
     "evidence": {
      "kind": "page",
      "chars": 868,
@@ -15034,12 +15034,12 @@
     "pipeline_version": "1.0.0",
     "model": null,
     "selection": {
-     "score": 2.5,
+     "score": 2,
      "why": {
       "source": 1,
       "categories": [],
       "core": true,
-      "fresh": true,
+      "fresh": false,
       "sensational": false
      }
     },
