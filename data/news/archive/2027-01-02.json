@@ -1,0 +1,71 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T13:52:04.212Z",
+ "result": "items",
+ "items": [
+  {
+   "id": "n-b98952e2cfcb",
+   "event_id": "eb98952e2cfcb",
+   "revision": 1,
+   "source": {
+    "id": "fed",
+    "name": "Federal Reserve",
+    "short": "Fed",
+    "region": "USA",
+    "license": "US-Bundesbehörde, gemeinfrei",
+    "license_url": "https://www.federalreserve.gov/disclaimer.htm"
+   },
+   "original_title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "also": [],
+   "published_at": "2026-12-30T19:00:00.000Z",
+   "retrieved_at": "2027-01-02T13:52:04.212Z",
+   "created_at": "2027-01-02T13:52:04.212Z",
+   "evidence": {
+    "kind": "page",
+    "chars": 868,
+    "truncated": false,
+    "hash": "952ed53b9985a89e"
+   },
+   "pipeline_version": "1.0.0",
+   "model": null,
+   "selection": {
+    "score": 2,
+    "why": {
+     "source": 1,
+     "categories": [],
+     "core": true,
+     "fresh": false,
+     "sensational": false
+    }
+   },
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "kurzfassung": null,
+   "facts": [
+    {
+     "text": null,
+     "quote": "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on December 8–9, 2026."
+    }
+   ],
+   "numbers": [],
+   "alltag": null,
+   "finanzwirkung": null,
+   "naechstes": null,
+   "categories": [],
+   "regions": [],
+   "sectors": [],
+   "companies": [],
+   "dividend": {
+    "status": "nicht erwähnt"
+   },
+   "glossary": [],
+   "scenario_link": null,
+   "event_date": "2026-12-30",
+   "words": 0,
+   "length_ok": false,
+   "status": "kurzmeldung",
+   "check_note": "Sprachmodell nicht verfügbar (Claude API 401: invalid x-api-key). Originaltitel und ein wörtlicher Satz aus der Quelle; Einordnung fehlt."
+  }
+ ],
+ "held": []
+}
